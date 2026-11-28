@@ -1,0 +1,13 @@
+/.venv/
+__pycache__/
+*.py[cod]
+/.env
+/.backfill*
+/work/
+
+# Commit the finished snapshot and keep the working cache local.
+/exports/*
+!/exports/README.md
+!/exports/covidlonghaulers/
+/exports/covidlonghaulers/.archive-dataset/
+/exports/covidlonghaulers/fight-or-flight/20261126T133623.835074Z-2ea1b8f1/
