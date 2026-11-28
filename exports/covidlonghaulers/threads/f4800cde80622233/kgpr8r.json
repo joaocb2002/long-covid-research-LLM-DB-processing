@@ -1,0 +1,51 @@
+{
+  "post": {
+    "id": "kgpr8r",
+    "subreddit": "covidlonghaulers",
+    "title": "Navigating healthcare costs [United States]",
+    "body": "[CAVEATS: This only covers the United States, and this does not specifically pertain to long covid costs, simply testing and covid treatment in general. I haven’t found much that speaks to how or if long haulers are covered by anything in particular, I’m hoping others can speak to their experiences]\n\nI’ve been trying to understand how the Cares Act and Families First act affect healthcare costs related to covid. I’ve seen a few folks repeatedly say on here that your costs for all treatment are covered if you have a positive test, and while I was pretty certain that was not correct, I really didn’t know so tried doing some digging.\n\nI think the people who thought *everything* would be covered were conflating the fact that all insurance companies (except short term) have to cover testing. However treatment is not mandated to be covered by insurance. [This article](https://www.kff.org/coronavirus-covid-19/issue-brief/five-things-to-know-about-the-cost-of-covid-19-testing-and-treatment/) is a bit old but covers this all pretty well. It has a table as well breaking down types of insurance and what’s covered for testing and treatment.\n\nAlso [this site](https://www.ahip.org/health-insurance-providers-respond-to-coronavirus-covid-19/#U) documents the things that many health insurance companies are doing to help with covid related healthcare. \n\nHowever, people who are completely uninsured may be able to have costs covered. As described via the [government website here](https://www.hrsa.gov/CovidUninsuredClaim), healthcare providers can apply to have the government cover any covid related services provided to uninsured individuals. It looks like the healthcare providers have to initiate this though, so I’m not sure how much power you would have and may need to advocate for them to do this. The provider gets reimbursed at medicare rates so might try to get you to pay more, although if they are concerned if they will collect anything I imagine they may be more motivated to go through the process to have the government pay for the services. \n\nUnfortunately personally none of this particularly helps myself, as I was uninsured while having covid (and recovered over 3 weeks at home, did not go to the hospital or get any treatment), but then got short term coverage as I was scared as symptoms lingered and the marketplace was not open to enroll in “real” insurance coverage. Who knows if long covid costs would have been covered by the uninsured option above, but it’s possible it might have been better to stay uninsured (great system, I know). \n\nAs of now will probably owe around $5-7k out of pocket. As others suggested, I will be trying to negotiate a payment plan with the providers, mainly in case the Biden/Harris administration is able to get any medical debt repayment/cancellation legislation through next year.\n\nWhat have others experiences been? Personally I know the costs have really added to the anxiety and certainly made symptoms worse, which is really the last thing any of us need.",
+    "permalink": "https://www.reddit.com/r/covidlonghaulers/comments/kgpr8r/navigating_healthcare_costs_united_states/",
+    "outbound_url": null,
+    "created_at": "2020-12-20T07:14:35+00:00",
+    "score": 2,
+    "comment_count": 1,
+    "source": "arctic-shift",
+    "author": "AlphaRocker",
+    "reddit_author_id": "t2_68ukn",
+    "flair": null,
+    "upvote_ratio": 1,
+    "locked": false,
+    "archived": false,
+    "edited_at": null,
+    "archive_retrieved_at": null,
+    "crosspost_parent_id": null,
+    "is_self": true,
+    "nsfw": false,
+    "spoiler": false,
+    "stickied": false,
+    "reddit_id": "t3_kgpr8r",
+    "author_id": "77c5111d520fd51594958c60bc8bcb345bb4f5cd5479a94e5504e3e6099eb046"
+  },
+  "comments": [
+    {
+      "id": "gghtic6",
+      "parent_id": "t3_kgpr8r",
+      "body": "In addition to negotiating a payment plan, you might even be able to negotiate the actual payment, with your doctor, hospital, or bill collector. You can ask what the lowest rate the provider charges insurance companies and try to get that rate applied to what you owe. There are a lot of people who don't pay their medical debt, and so the provider or collector might appreciate something as compared to nothing and give you some leeway.",
+      "permalink": "https://www.reddit.com/r/covidlonghaulers/comments/kgpr8r/navigating_healthcare_costs_united_states/gghtic6/",
+      "created_at": "2020-12-20T16:59:11+00:00",
+      "score": 1,
+      "is_submitter": false,
+      "depth": null,
+      "author": null,
+      "reddit_id": "t1_gghtic6",
+      "post_id": "kgpr8r",
+      "reddit_author_id": null,
+      "edited_at": null,
+      "archive_retrieved_at": "2021-04-26T13:41:37+00:00",
+      "author_id": null
+    }
+  ],
+  "comments_may_be_incomplete": false,
+  "comments_notes": [],
+  "comments_error": null
+}

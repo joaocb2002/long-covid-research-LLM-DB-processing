@@ -1,0 +1,33 @@
+{
+  "post": {
+    "id": "ngva6h",
+    "subreddit": "covidlonghaulers",
+    "title": "Risk of clinical sequelae after the acute phase of SARS-CoV-2 infection: retrospective cohort study",
+    "body": " \n\n##  [Risk of clinical sequelae after the acute phase of SARS-CoV-2 infection: retrospective cohort study | The BMJ](https://www.bmj.com/content/373/bmj.n1098) \n\n## Abstract\n\n**Objective** To evaluate the excess risk and relative hazards for developing incident clinical sequelae after the acute phase of SARS-CoV-2 infection in adults aged 18-65.\n\n**Design** Retrospective cohort study.\n\n**Setting** Three merged data sources from a large United States health plan: a large national administrative claims database, an outpatient laboratory testing database, and an inpatient hospital admissions database.\n\n**Participants** Individuals aged 18-65 with continuous enrollment in the health plan from January 2019 to the date of a diagnosis of SARS-CoV-2 infection. Three comparator groups, matched by propensity score, to individuals infected with SARS-CoV-2: a 2020 comparator group, an historical 2019 comparator group, and an historical comparator group with viral lower respiratory tract illness.\n\n**Main outcome measures** More than 50 clinical sequelae after the acute phase of SARS-CoV-2 infection (defined as the date of first SARS-CoV-2 diagnosis (index date) plus 21 days) were identified using ICD-10 (international classification of diseases, 10th revision) codes. Excess risk in the four months after acute infection and hazard ratios with Bonferroni corrected 95% confidence intervals were calculated.\n\n**Results** 14% of adults aged ≤65 who were infected with SARS-CoV-2 (27 074 of 193 113) had at least one new type of clinical sequelae that required medical care after the acute phase of the illness, which was 4.95% higher than in the 2020 comparator group. The risk for specific new sequelae attributable to SARS-Cov-2 infection after the acute phase, including chronic respiratory failure, cardiac arrythmia, hypercoagulability, encephalopathy, peripheral neuropathy, amnesia (memory difficulty), diabetes, liver test abnormalities, myocarditis, anxiety, and fatigue, was significantly greater than in the three comparator groups (2020, 2019, and viral lower respiratory tract illness groups) (all P<0.001). Significant risk differences because of SARS-CoV-2 infection ranged from 0.02 to 2.26 per 100 people (all P<0.001), and hazard ratios ranged from 1.24 to 25.65 compared with the 2020 comparator group.\n\n**Conclusions** The results indicate the excess risk of developing new clinical sequelae after the acute phase of SARS-CoV-2 infection, including specific types of sequelae less commonly seen in other viral illnesses. Although individuals who were older, had pre-existing conditions, and were admitted to hospital because of covid-19 were at greatest excess risk, younger adults (aged ≤50), those with no pre-existing conditions, or those not admitted to hospital for covid-19 also had an increased risk of developing new clinical sequelae. The greater risk for incident sequelae after the acute phase of SARS-CoV-2 infection is relevant for healthcare planning.",
+    "permalink": "https://www.reddit.com/r/covidlonghaulers/comments/ngva6h/risk_of_clinical_sequelae_after_the_acute_phase/",
+    "outbound_url": null,
+    "created_at": "2021-05-20T09:08:29+00:00",
+    "score": 4,
+    "comment_count": 0,
+    "source": "arctic-shift",
+    "author": "TomLachaise",
+    "reddit_author_id": "t2_3vs551wz",
+    "flair": "Research",
+    "upvote_ratio": 1,
+    "locked": false,
+    "archived": false,
+    "edited_at": null,
+    "archive_retrieved_at": null,
+    "crosspost_parent_id": null,
+    "is_self": true,
+    "nsfw": false,
+    "spoiler": false,
+    "stickied": false,
+    "reddit_id": "t3_ngva6h",
+    "author_id": "689ffcecb03346aff917c142d68223d603bef6ca9687d2d057a81e8d4c89c581"
+  },
+  "comments": [],
+  "comments_may_be_incomplete": false,
+  "comments_notes": [],
+  "comments_error": null
+}

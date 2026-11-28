@@ -1,0 +1,33 @@
+{
+  "post": {
+    "id": "1u474xm",
+    "subreddit": "covidlonghaulers",
+    "title": "I analyzed 41 Reddit baricitinib anecdotes to find stats on outcome, onset timing, dosing, testing, and side effecs!",
+    "body": "*Previously: [I analyzed all Long COVID/ME rapamycin anecdotes on Reddit](https://www.reddit.com/r/covidlonghaulers/comments/1u1meva/i_analyzed_all_long_covidme_rapamycin_anecdotes/)*\n\nI have a 3.3 million record database on my computer of every post from 14 Long COVID and ME subreddits. De-duplicated to one baricitinib record per username and ran each anecdote through Claude Code with a structured prompt, then explored the bits that looked interesting.\n\nOf **41 unique people** who actually took baricitinib, 36 reported a clear outcome: **64% reported at least partial benefit, 25% saw no effect, and 11% got worse.**\n\n|Outcome|n|% of takers|\n|:-|:-|:-|\n|Very effective|10|28%|\n|Somewhat effective|13|36%|\n|No effect|9|25%|\n|Somewhat worse|1|3%|\n|Much worse|3|8%|\n\n# Time to effect\n\nOf 23 positive responders, 11 gave a specific time to first noticing anything (from first dose):\n\n|Time to first effect|n|\n|:-|:-|\n|<2 weeks|6|\n|2-6 weeks|5|\n|not stated|12|\n\nFour felt something within the first few days, a couple even on day one (\"PEM went away almost instantly\"). Most who gave a time landed in the 1-3 week range. Onset did NOT track dose - fast and slow responders were on similar doses, so onset looks to be pretty binary and individual.\n\n# Testing\n\nBaricitinib is an immune drug, and a chunk of people ran inflammatory labs around it - cytokine panels, interferon, IncellDx-style immune panels, IL-6/IL-8, ANA. I split takers by whether they tested *before* starting:\n\n* **10 of 41 tested beforehand; 9 said the labs guided the decision; 10 also re-tested after** (to track response or for safety monitoring).\n* **People who tested first responded better.** 77% of them got better and *zero* reported no effect, vs 59% got better / 33% no-effect among those who didn't test.\n* **But testing did NOT prevent bad reactions.** 2 of the 4 who got worse had tested beforehand - one was even guided by labs. However, the serious reactions (one hospitalization with electrolyte/kidney issues + MCAS flare, one Lyme reactivation, early flares) looked idiosyncratic and safety-related, not something the inflammatory panels would have predicted.\n\n# Dose\n\n4 mg/day was by far the most common target. Several people titrated up from 1-2 mg, usually for tolerability rather than because more worked better. A few held 2 mg (sometimes dose-reduced for kidney function) and still improved.\n\n# What improved (for responders)\n\n|Symptom|% of responders|\n|:-|:-|\n|Energy / fatigue|43%|\n|Brain fog|39%|\n|PEM|30%|\n|Pain|30%|\n|Overall / back toward baseline|17%|\n|Exercise tolerance|13%|\n|POTS / dysautonomia|9%|\n|Sleep|4%|\n|Mood|4%|\n|MCAS|4%|\n|Gut|4%|\n\n# Side effects (% of everyone who took it)\n\n|Side effect|%|\n|:-|:-|\n|Infections (URIs, UTIs, cold sores)|7%|\n|Acne / rash|5%|\n|GI upset|5%|\n|Headache|5%|\n|MCAS flare|2%|\n\n# The worse-reaction profile\n\nOnly 4 of 36 worsened, but the bad ones were pretty bad: a trial participant hospitalized with severe electrolyte/kidney problems and a months-long MCAS flare, a Lyme reactivation, and two people who flared hard in the first week or two and had to stop.\n\n# Caveats\n\n* **Self-reported, uncontrolled, selection-biased** - people who improve are really motivated to post, especially about an exotic drug, and Long COVID can fluctuate on its own, so some \"responses\" are noise.\n* **Many were on concurrent treatments** (SCIG, other immune meds, big supplement stacks) - attribution to baricitinib alone can be tougher with a non-immediate onset. \n* **The LLM classification is approximate** and the testing/onset splits run on small subsets, so trust the rankings more than the exact decimals.\n\nWhat's next: Maraviroc? Stellate ganglion block? Open to requests.",
+    "permalink": "https://www.reddit.com/r/covidlonghaulers/comments/1u474xm/i_analyzed_41_reddit_baricitinib_anecdotes_to/",
+    "outbound_url": null,
+    "created_at": "2026-06-12T20:46:30+00:00",
+    "score": 3,
+    "comment_count": 0,
+    "source": "arctic-shift",
+    "author": "Liface",
+    "reddit_author_id": "t2_3bby9",
+    "flair": "Research",
+    "upvote_ratio": 1,
+    "locked": false,
+    "archived": false,
+    "edited_at": null,
+    "archive_retrieved_at": "2026-06-12T20:46:56+00:00",
+    "crosspost_parent_id": null,
+    "is_self": true,
+    "nsfw": false,
+    "spoiler": false,
+    "stickied": false,
+    "reddit_id": "t3_1u474xm",
+    "author_id": "b5bd0c12e37ad0b927cc6950cb7a5cb954afb76ae74be140d42e15ff5e4744ad"
+  },
+  "comments": [],
+  "comments_may_be_incomplete": false,
+  "comments_notes": [],
+  "comments_error": null
+}

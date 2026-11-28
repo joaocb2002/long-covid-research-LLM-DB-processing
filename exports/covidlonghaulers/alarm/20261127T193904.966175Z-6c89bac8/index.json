@@ -1,0 +1,1077 @@
+{
+  "subreddit": "covidlonghaulers",
+  "query": "alarm",
+  "source": "arctic-shift",
+  "search": {
+    "method": "archive_history_local_phrase",
+    "records_scanned": 123510,
+    "notes": [],
+    "archive_snapshot_at": "2026-11-25T19:44:32.783651+00:00"
+  },
+  "after": null,
+  "collected_at": "2026-11-27T19:39:04.966175+00:00",
+  "post_limit": null,
+  "comment_limit": null,
+  "include_usernames": true,
+  "matching_posts_fetched": 151,
+  "status": "finished",
+  "results": [
+    {
+      "rank": 1,
+      "post_id": "1y5fgz8",
+      "file": "../../threads/f4800cde80622233/1y5fgz8.json",
+      "comments_saved": 5,
+      "comments_may_be_incomplete": false
+    },
+    {
+      "rank": 2,
+      "post_id": "1bt493z",
+      "file": "../../threads/f4800cde80622233/1bt493z.json",
+      "comments_saved": 10,
+      "comments_may_be_incomplete": false
+    },
+    {
+      "rank": 3,
+      "post_id": "170phea",
+      "file": "../../threads/f4800cde80622233/170phea.json",
+      "comments_saved": 6,
+      "comments_may_be_incomplete": false
+    },
+    {
+      "rank": 4,
+      "post_id": "14wnzuk",
+      "file": "../../threads/f4800cde80622233/14wnzuk.json",
+      "comments_saved": 6,
+      "comments_may_be_incomplete": false
+    },
+    {
+      "rank": 5,
+      "post_id": "19bow70",
+      "file": "../../threads/f4800cde80622233/19bow70.json",
+      "comments_saved": 1,
+      "comments_may_be_incomplete": false
+    },
+    {
+      "rank": 6,
+      "post_id": "128lq64",
+      "file": "../../threads/f4800cde80622233/128lq64.json",
+      "comments_saved": 2,
+      "comments_may_be_incomplete": false
+    },
+    {
+      "rank": 7,
+      "post_id": "1280ta4",
+      "file": "../../threads/f4800cde80622233/1280ta4.json",
+      "comments_saved": 77,
+      "comments_may_be_incomplete": false
+    },
+    {
+      "rank": 8,
+      "post_id": "rp4vkg",
+      "file": "../../threads/f4800cde80622233/rp4vkg.json",
+      "comments_saved": 5,
+      "comments_may_be_incomplete": false
+    },
+    {
+      "rank": 9,
+      "post_id": "kzc5nz",
+      "file": "../../threads/f4800cde80622233/kzc5nz.json",
+      "comments_saved": 7,
+      "comments_may_be_incomplete": false
+    },
+    {
+      "rank": 10,
+      "post_id": "i1edvs",
+      "file": "../../threads/f4800cde80622233/i1edvs.json",
+      "comments_saved": 4,
+      "comments_may_be_incomplete": false
+    },
+    {
+      "rank": 11,
+      "post_id": "1y5acgl",
+      "file": "../../threads/f4800cde80622233/1y5acgl.json",
+      "comments_saved": 16,
+      "comments_may_be_incomplete": false
+    },
+    {
+      "rank": 12,
+      "post_id": "1xtwc5i",
+      "file": "../../threads/f4800cde80622233/1xtwc5i.json",
+      "comments_saved": 8,
+      "comments_may_be_incomplete": false
+    },
+    {
+      "rank": 13,
+      "post_id": "1x9m211",
+      "file": "../../threads/f4800cde80622233/1x9m211.json",
+      "comments_saved": 17,
+      "comments_may_be_incomplete": false
+    },
+    {
+      "rank": 14,
+      "post_id": "1wrkcpb",
+      "file": "../../threads/f4800cde80622233/1wrkcpb.json",
+      "comments_saved": 11,
+      "comments_may_be_incomplete": false
+    },
+    {
+      "rank": 15,
+      "post_id": "1vxvwfv",
+      "file": "../../threads/f4800cde80622233/1vxvwfv.json",
+      "comments_saved": 6,
+      "comments_may_be_incomplete": false
+    },
+    {
+      "rank": 16,
+      "post_id": "1vbdqfg",
+      "file": "../../threads/f4800cde80622233/1vbdqfg.json",
+      "comments_saved": 1,
+      "comments_may_be_incomplete": false
+    },
+    {
+      "rank": 17,
+      "post_id": "1vbdcjg",
+      "file": "../../threads/f4800cde80622233/1vbdcjg.json",
+      "comments_saved": 0,
+      "comments_may_be_incomplete": false
+    },
+    {
+      "rank": 18,
+      "post_id": "1v58ar5",
+      "file": "../../threads/f4800cde80622233/1v58ar5.json",
+      "comments_saved": 5,
+      "comments_may_be_incomplete": false
+    },
+    {
+      "rank": 19,
+      "post_id": "1v0x70t",
+      "file": "../../threads/f4800cde80622233/1v0x70t.json",
+      "comments_saved": 1,
+      "comments_may_be_incomplete": false
+    },
+    {
+      "rank": 20,
+      "post_id": "1uzajgq",
+      "file": "../../threads/f4800cde80622233/1uzajgq.json",
+      "comments_saved": 0,
+      "comments_may_be_incomplete": false
+    },
+    {
+      "rank": 21,
+      "post_id": "1uklmfx",
+      "file": "../../threads/f4800cde80622233/1uklmfx.json",
+      "comments_saved": 40,
+      "comments_may_be_incomplete": false
+    },
+    {
+      "rank": 22,
+      "post_id": "1udx1mg",
+      "file": "../../threads/f4800cde80622233/1udx1mg.json",
+      "comments_saved": 1,
+      "comments_may_be_incomplete": false
+    },
+    {
+      "rank": 23,
+      "post_id": "1toc0xa",
+      "file": "../../threads/f4800cde80622233/1toc0xa.json",
+      "comments_saved": 32,
+      "comments_may_be_incomplete": false
+    },
+    {
+      "rank": 24,
+      "post_id": "1tldh7h",
+      "file": "../../threads/f4800cde80622233/1tldh7h.json",
+      "comments_saved": 9,
+      "comments_may_be_incomplete": false
+    },
+    {
+      "rank": 25,
+      "post_id": "1ta8pyq",
+      "file": "../../threads/f4800cde80622233/1ta8pyq.json",
+      "comments_saved": 13,
+      "comments_may_be_incomplete": false
+    },
+    {
+      "rank": 26,
+      "post_id": "1t81kdz",
+      "file": "../../threads/f4800cde80622233/1t81kdz.json",
+      "comments_saved": 5,
+      "comments_may_be_incomplete": false
+    },
+    {
+      "rank": 27,
+      "post_id": "1t4ojgb",
+      "file": "../../threads/f4800cde80622233/1t4ojgb.json",
+      "comments_saved": 2,
+      "comments_may_be_incomplete": false
+    },
+    {
+      "rank": 28,
+      "post_id": "1t2qdbg",
+      "file": "../../threads/f4800cde80622233/1t2qdbg.json",
+      "comments_saved": 6,
+      "comments_may_be_incomplete": false
+    },
+    {
+      "rank": 29,
+      "post_id": "1t11w7z",
+      "file": "../../threads/f4800cde80622233/1t11w7z.json",
+      "comments_saved": 1,
+      "comments_may_be_incomplete": false
+    },
+    {
+      "rank": 30,
+      "post_id": "1sprktp",
+      "file": "../../threads/f4800cde80622233/1sprktp.json",
+      "comments_saved": 42,
+      "comments_may_be_incomplete": false
+    },
+    {
+      "rank": 31,
+      "post_id": "1s0htyw",
+      "file": "../../threads/f4800cde80622233/1s0htyw.json",
+      "comments_saved": 4,
+      "comments_may_be_incomplete": false
+    },
+    {
+      "rank": 32,
+      "post_id": "1reh84g",
+      "file": "../../threads/f4800cde80622233/1reh84g.json",
+      "comments_saved": 4,
+      "comments_may_be_incomplete": false
+    },
+    {
+      "rank": 33,
+      "post_id": "1qwn12h",
+      "file": "../../threads/f4800cde80622233/1qwn12h.json",
+      "comments_saved": 28,
+      "comments_may_be_incomplete": false
+    },
+    {
+      "rank": 34,
+      "post_id": "1q5hgay",
+      "file": "../../threads/f4800cde80622233/1q5hgay.json",
+      "comments_saved": 212,
+      "comments_may_be_incomplete": false
+    },
+    {
+      "rank": 35,
+      "post_id": "1pxbu8j",
+      "file": "../../threads/f4800cde80622233/1pxbu8j.json",
+      "comments_saved": 4,
+      "comments_may_be_incomplete": false
+    },
+    {
+      "rank": 36,
+      "post_id": "1p59py5",
+      "file": "../../threads/f4800cde80622233/1p59py5.json",
+      "comments_saved": 2,
+      "comments_may_be_incomplete": false
+    },
+    {
+      "rank": 37,
+      "post_id": "1oegc68",
+      "file": "../../threads/f4800cde80622233/1oegc68.json",
+      "comments_saved": 121,
+      "comments_may_be_incomplete": false
+    },
+    {
+      "rank": 38,
+      "post_id": "1nvnxnl",
+      "file": "../../threads/f4800cde80622233/1nvnxnl.json",
+      "comments_saved": 8,
+      "comments_may_be_incomplete": false
+    },
+    {
+      "rank": 39,
+      "post_id": "1nqdi4u",
+      "file": "../../threads/f4800cde80622233/1nqdi4u.json",
+      "comments_saved": 11,
+      "comments_may_be_incomplete": false
+    },
+    {
+      "rank": 40,
+      "post_id": "1ney15u",
+      "file": "../../threads/f4800cde80622233/1ney15u.json",
+      "comments_saved": 13,
+      "comments_may_be_incomplete": false
+    },
+    {
+      "rank": 41,
+      "post_id": "1ndln4m",
+      "file": "../../threads/f4800cde80622233/1ndln4m.json",
+      "comments_saved": 19,
+      "comments_may_be_incomplete": false
+    },
+    {
+      "rank": 42,
+      "post_id": "1n09hhx",
+      "file": "../../threads/f4800cde80622233/1n09hhx.json",
+      "comments_saved": 106,
+      "comments_may_be_incomplete": false
+    },
+    {
+      "rank": 43,
+      "post_id": "1mcndvr",
+      "file": "../../threads/f4800cde80622233/1mcndvr.json",
+      "comments_saved": 21,
+      "comments_may_be_incomplete": false
+    },
+    {
+      "rank": 44,
+      "post_id": "1kukimi",
+      "file": "../../threads/f4800cde80622233/1kukimi.json",
+      "comments_saved": 32,
+      "comments_may_be_incomplete": false
+    },
+    {
+      "rank": 45,
+      "post_id": "1ktmqkt",
+      "file": "../../threads/f4800cde80622233/1ktmqkt.json",
+      "comments_saved": 7,
+      "comments_may_be_incomplete": false
+    },
+    {
+      "rank": 46,
+      "post_id": "1krz951",
+      "file": "../../threads/f4800cde80622233/1krz951.json",
+      "comments_saved": 238,
+      "comments_may_be_incomplete": false
+    },
+    {
+      "rank": 47,
+      "post_id": "1klr8h3",
+      "file": "../../threads/f4800cde80622233/1klr8h3.json",
+      "comments_saved": 49,
+      "comments_may_be_incomplete": false
+    },
+    {
+      "rank": 48,
+      "post_id": "1kkxkdb",
+      "file": "../../threads/f4800cde80622233/1kkxkdb.json",
+      "comments_saved": 3,
+      "comments_may_be_incomplete": false
+    },
+    {
+      "rank": 49,
+      "post_id": "1kbotio",
+      "file": "../../threads/f4800cde80622233/1kbotio.json",
+      "comments_saved": 2,
+      "comments_may_be_incomplete": false
+    },
+    {
+      "rank": 50,
+      "post_id": "1k41bpu",
+      "file": "../../threads/f4800cde80622233/1k41bpu.json",
+      "comments_saved": 10,
+      "comments_may_be_incomplete": false
+    },
+    {
+      "rank": 51,
+      "post_id": "1jb8gtt",
+      "file": "../../threads/f4800cde80622233/1jb8gtt.json",
+      "comments_saved": 117,
+      "comments_may_be_incomplete": false
+    },
+    {
+      "rank": 52,
+      "post_id": "1j9i61e",
+      "file": "../../threads/f4800cde80622233/1j9i61e.json",
+      "comments_saved": 117,
+      "comments_may_be_incomplete": false
+    },
+    {
+      "rank": 53,
+      "post_id": "1iti8wt",
+      "file": "../../threads/f4800cde80622233/1iti8wt.json",
+      "comments_saved": 35,
+      "comments_may_be_incomplete": false
+    },
+    {
+      "rank": 54,
+      "post_id": "1irp6n3",
+      "file": "../../threads/f4800cde80622233/1irp6n3.json",
+      "comments_saved": 3,
+      "comments_may_be_incomplete": false
+    },
+    {
+      "rank": 55,
+      "post_id": "1iqaena",
+      "file": "../../threads/f4800cde80622233/1iqaena.json",
+      "comments_saved": 5,
+      "comments_may_be_incomplete": false
+    },
+    {
+      "rank": 56,
+      "post_id": "1imfio1",
+      "file": "../../threads/f4800cde80622233/1imfio1.json",
+      "comments_saved": 10,
+      "comments_may_be_incomplete": false
+    },
+    {
+      "rank": 57,
+      "post_id": "1i8hcek",
+      "file": "../../threads/f4800cde80622233/1i8hcek.json",
+      "comments_saved": 27,
+      "comments_may_be_incomplete": false
+    },
+    {
+      "rank": 58,
+      "post_id": "1i7boj0",
+      "file": "../../threads/f4800cde80622233/1i7boj0.json",
+      "comments_saved": 2,
+      "comments_may_be_incomplete": false
+    },
+    {
+      "rank": 59,
+      "post_id": "1i5eknr",
+      "file": "../../threads/f4800cde80622233/1i5eknr.json",
+      "comments_saved": 0,
+      "comments_may_be_incomplete": false
+    },
+    {
+      "rank": 60,
+      "post_id": "1i2d8v3",
+      "file": "../../threads/f4800cde80622233/1i2d8v3.json",
+      "comments_saved": 1,
+      "comments_may_be_incomplete": false
+    },
+    {
+      "rank": 61,
+      "post_id": "1hj0b6m",
+      "file": "../../threads/f4800cde80622233/1hj0b6m.json",
+      "comments_saved": 15,
+      "comments_may_be_incomplete": false
+    },
+    {
+      "rank": 62,
+      "post_id": "1ha43wo",
+      "file": "../../threads/f4800cde80622233/1ha43wo.json",
+      "comments_saved": 6,
+      "comments_may_be_incomplete": false
+    },
+    {
+      "rank": 63,
+      "post_id": "1h6jv2f",
+      "file": "../../threads/f4800cde80622233/1h6jv2f.json",
+      "comments_saved": 4,
+      "comments_may_be_incomplete": false
+    },
+    {
+      "rank": 64,
+      "post_id": "1gpwaeb",
+      "file": "../../threads/f4800cde80622233/1gpwaeb.json",
+      "comments_saved": 134,
+      "comments_may_be_incomplete": false
+    },
+    {
+      "rank": 65,
+      "post_id": "1gp56bw",
+      "file": "../../threads/f4800cde80622233/1gp56bw.json",
+      "comments_saved": 49,
+      "comments_may_be_incomplete": false
+    },
+    {
+      "rank": 66,
+      "post_id": "1flddsy",
+      "file": "../../threads/f4800cde80622233/1flddsy.json",
+      "comments_saved": 18,
+      "comments_may_be_incomplete": false
+    },
+    {
+      "rank": 67,
+      "post_id": "1f5ru8s",
+      "file": "../../threads/f4800cde80622233/1f5ru8s.json",
+      "comments_saved": 53,
+      "comments_may_be_incomplete": false
+    },
+    {
+      "rank": 68,
+      "post_id": "1f4g82i",
+      "file": "../../threads/f4800cde80622233/1f4g82i.json",
+      "comments_saved": 61,
+      "comments_may_be_incomplete": false
+    },
+    {
+      "rank": 69,
+      "post_id": "1eihutx",
+      "file": "../../threads/f4800cde80622233/1eihutx.json",
+      "comments_saved": 32,
+      "comments_may_be_incomplete": false
+    },
+    {
+      "rank": 70,
+      "post_id": "1degg7g",
+      "file": "../../threads/f4800cde80622233/1degg7g.json",
+      "comments_saved": 4,
+      "comments_may_be_incomplete": false
+    },
+    {
+      "rank": 71,
+      "post_id": "1dchhox",
+      "file": "../../threads/f4800cde80622233/1dchhox.json",
+      "comments_saved": 4,
+      "comments_may_be_incomplete": false
+    },
+    {
+      "rank": 72,
+      "post_id": "1cufdad",
+      "file": "../../threads/f4800cde80622233/1cufdad.json",
+      "comments_saved": 23,
+      "comments_may_be_incomplete": false
+    },
+    {
+      "rank": 73,
+      "post_id": "1cj28u3",
+      "file": "../../threads/f4800cde80622233/1cj28u3.json",
+      "comments_saved": 18,
+      "comments_may_be_incomplete": false
+    },
+    {
+      "rank": 74,
+      "post_id": "1c6dm6d",
+      "file": "../../threads/f4800cde80622233/1c6dm6d.json",
+      "comments_saved": 20,
+      "comments_may_be_incomplete": false
+    },
+    {
+      "rank": 75,
+      "post_id": "1c09fv2",
+      "file": "../../threads/f4800cde80622233/1c09fv2.json",
+      "comments_saved": 2,
+      "comments_may_be_incomplete": false
+    },
+    {
+      "rank": 76,
+      "post_id": "1bz7524",
+      "file": "../../threads/f4800cde80622233/1bz7524.json",
+      "comments_saved": 18,
+      "comments_may_be_incomplete": false
+    },
+    {
+      "rank": 77,
+      "post_id": "1bz4cm6",
+      "file": "../../threads/f4800cde80622233/1bz4cm6.json",
+      "comments_saved": 14,
+      "comments_may_be_incomplete": false
+    },
+    {
+      "rank": 78,
+      "post_id": "1bfirat",
+      "file": "../../threads/f4800cde80622233/1bfirat.json",
+      "comments_saved": 0,
+      "comments_may_be_incomplete": false
+    },
+    {
+      "rank": 79,
+      "post_id": "1bf1csj",
+      "file": "../../threads/f4800cde80622233/1bf1csj.json",
+      "comments_saved": 12,
+      "comments_may_be_incomplete": false
+    },
+    {
+      "rank": 80,
+      "post_id": "1bbrc8m",
+      "file": "../../threads/f4800cde80622233/1bbrc8m.json",
+      "comments_saved": 3,
+      "comments_may_be_incomplete": false
+    },
+    {
+      "rank": 81,
+      "post_id": "1b6dncm",
+      "file": "../../threads/f4800cde80622233/1b6dncm.json",
+      "comments_saved": 3,
+      "comments_may_be_incomplete": false
+    },
+    {
+      "rank": 82,
+      "post_id": "1auvoad",
+      "file": "../../threads/f4800cde80622233/1auvoad.json",
+      "comments_saved": 110,
+      "comments_may_be_incomplete": false
+    },
+    {
+      "rank": 83,
+      "post_id": "190cyzk",
+      "file": "../../threads/f4800cde80622233/190cyzk.json",
+      "comments_saved": 60,
+      "comments_may_be_incomplete": false
+    },
+    {
+      "rank": 84,
+      "post_id": "18q3ota",
+      "file": "../../threads/f4800cde80622233/18q3ota.json",
+      "comments_saved": 2,
+      "comments_may_be_incomplete": false
+    },
+    {
+      "rank": 85,
+      "post_id": "18jk7rw",
+      "file": "../../threads/f4800cde80622233/18jk7rw.json",
+      "comments_saved": 31,
+      "comments_may_be_incomplete": false
+    },
+    {
+      "rank": 86,
+      "post_id": "18gq4b4",
+      "file": "../../threads/f4800cde80622233/18gq4b4.json",
+      "comments_saved": 2,
+      "comments_may_be_incomplete": false
+    },
+    {
+      "rank": 87,
+      "post_id": "181y8rq",
+      "file": "../../threads/f4800cde80622233/181y8rq.json",
+      "comments_saved": 0,
+      "comments_may_be_incomplete": false
+    },
+    {
+      "rank": 88,
+      "post_id": "17q4p7d",
+      "file": "../../threads/f4800cde80622233/17q4p7d.json",
+      "comments_saved": 57,
+      "comments_may_be_incomplete": false
+    },
+    {
+      "rank": 89,
+      "post_id": "17bjsmv",
+      "file": "../../threads/f4800cde80622233/17bjsmv.json",
+      "comments_saved": 8,
+      "comments_may_be_incomplete": false
+    },
+    {
+      "rank": 90,
+      "post_id": "16wuje3",
+      "file": "../../threads/f4800cde80622233/16wuje3.json",
+      "comments_saved": 5,
+      "comments_may_be_incomplete": false
+    },
+    {
+      "rank": 91,
+      "post_id": "16j5h3f",
+      "file": "../../threads/f4800cde80622233/16j5h3f.json",
+      "comments_saved": 25,
+      "comments_may_be_incomplete": false
+    },
+    {
+      "rank": 92,
+      "post_id": "15tks54",
+      "file": "../../threads/f4800cde80622233/15tks54.json",
+      "comments_saved": 2,
+      "comments_may_be_incomplete": false
+    },
+    {
+      "rank": 93,
+      "post_id": "15edux2",
+      "file": "../../threads/f4800cde80622233/15edux2.json",
+      "comments_saved": 21,
+      "comments_may_be_incomplete": false
+    },
+    {
+      "rank": 94,
+      "post_id": "15e8u74",
+      "file": "../../threads/f4800cde80622233/15e8u74.json",
+      "comments_saved": 3,
+      "comments_may_be_incomplete": false
+    },
+    {
+      "rank": 95,
+      "post_id": "14nw3vd",
+      "file": "../../threads/f4800cde80622233/14nw3vd.json",
+      "comments_saved": 38,
+      "comments_may_be_incomplete": false
+    },
+    {
+      "rank": 96,
+      "post_id": "14etyvr",
+      "file": "../../threads/f4800cde80622233/14etyvr.json",
+      "comments_saved": 2,
+      "comments_may_be_incomplete": false
+    },
+    {
+      "rank": 97,
+      "post_id": "13ss9g1",
+      "file": "../../threads/f4800cde80622233/13ss9g1.json",
+      "comments_saved": 2,
+      "comments_may_be_incomplete": false
+    },
+    {
+      "rank": 98,
+      "post_id": "13j2ji0",
+      "file": "../../threads/f4800cde80622233/13j2ji0.json",
+      "comments_saved": 20,
+      "comments_may_be_incomplete": false
+    },
+    {
+      "rank": 99,
+      "post_id": "138gknn",
+      "file": "../../threads/f4800cde80622233/138gknn.json",
+      "comments_saved": 34,
+      "comments_may_be_incomplete": false
+    },
+    {
+      "rank": 100,
+      "post_id": "12xwzmi",
+      "file": "../../threads/f4800cde80622233/12xwzmi.json",
+      "comments_saved": 30,
+      "comments_may_be_incomplete": true
+    },
+    {
+      "rank": 101,
+      "post_id": "12jt3nf",
+      "file": "../../threads/f4800cde80622233/12jt3nf.json",
+      "comments_saved": 1,
+      "comments_may_be_incomplete": false
+    },
+    {
+      "rank": 102,
+      "post_id": "12hwkgq",
+      "file": "../../threads/f4800cde80622233/12hwkgq.json",
+      "comments_saved": 136,
+      "comments_may_be_incomplete": false
+    },
+    {
+      "rank": 103,
+      "post_id": "12aledj",
+      "file": "../../threads/f4800cde80622233/12aledj.json",
+      "comments_saved": 5,
+      "comments_may_be_incomplete": false
+    },
+    {
+      "rank": 104,
+      "post_id": "11bhvbb",
+      "file": "../../threads/f4800cde80622233/11bhvbb.json",
+      "comments_saved": 6,
+      "comments_may_be_incomplete": false
+    },
+    {
+      "rank": 105,
+      "post_id": "1131y5c",
+      "file": "../../threads/f4800cde80622233/1131y5c.json",
+      "comments_saved": 2,
+      "comments_may_be_incomplete": false
+    },
+    {
+      "rank": 106,
+      "post_id": "110pf9y",
+      "file": "../../threads/f4800cde80622233/110pf9y.json",
+      "comments_saved": 86,
+      "comments_may_be_incomplete": false
+    },
+    {
+      "rank": 107,
+      "post_id": "10ys1z3",
+      "file": "../../threads/f4800cde80622233/10ys1z3.json",
+      "comments_saved": 136,
+      "comments_may_be_incomplete": true
+    },
+    {
+      "rank": 108,
+      "post_id": "10uqlca",
+      "file": "../../threads/f4800cde80622233/10uqlca.json",
+      "comments_saved": 2,
+      "comments_may_be_incomplete": false
+    },
+    {
+      "rank": 109,
+      "post_id": "zzatc1",
+      "file": "../../threads/f4800cde80622233/zzatc1.json",
+      "comments_saved": 12,
+      "comments_may_be_incomplete": false
+    },
+    {
+      "rank": 110,
+      "post_id": "zxvbjd",
+      "file": "../../threads/f4800cde80622233/zxvbjd.json",
+      "comments_saved": 18,
+      "comments_may_be_incomplete": false
+    },
+    {
+      "rank": 111,
+      "post_id": "zvtnha",
+      "file": "../../threads/f4800cde80622233/zvtnha.json",
+      "comments_saved": 10,
+      "comments_may_be_incomplete": false
+    },
+    {
+      "rank": 112,
+      "post_id": "zt50gh",
+      "file": "../../threads/f4800cde80622233/zt50gh.json",
+      "comments_saved": 5,
+      "comments_may_be_incomplete": false
+    },
+    {
+      "rank": 113,
+      "post_id": "zr7snn",
+      "file": "../../threads/f4800cde80622233/zr7snn.json",
+      "comments_saved": 10,
+      "comments_may_be_incomplete": false
+    },
+    {
+      "rank": 114,
+      "post_id": "zq7omm",
+      "file": "../../threads/f4800cde80622233/zq7omm.json",
+      "comments_saved": 2,
+      "comments_may_be_incomplete": false
+    },
+    {
+      "rank": 115,
+      "post_id": "z9ht0b",
+      "file": "../../threads/f4800cde80622233/z9ht0b.json",
+      "comments_saved": 11,
+      "comments_may_be_incomplete": false
+    },
+    {
+      "rank": 116,
+      "post_id": "z4perc",
+      "file": "../../threads/f4800cde80622233/z4perc.json",
+      "comments_saved": 6,
+      "comments_may_be_incomplete": false
+    },
+    {
+      "rank": 117,
+      "post_id": "xjwf0e",
+      "file": "../../threads/f4800cde80622233/xjwf0e.json",
+      "comments_saved": 1,
+      "comments_may_be_incomplete": false
+    },
+    {
+      "rank": 118,
+      "post_id": "wurg2v",
+      "file": "../../threads/f4800cde80622233/wurg2v.json",
+      "comments_saved": 15,
+      "comments_may_be_incomplete": true
+    },
+    {
+      "rank": 119,
+      "post_id": "welci4",
+      "file": "../../threads/f4800cde80622233/welci4.json",
+      "comments_saved": 7,
+      "comments_may_be_incomplete": false
+    },
+    {
+      "rank": 120,
+      "post_id": "w92gb2",
+      "file": "../../threads/f4800cde80622233/w92gb2.json",
+      "comments_saved": 3,
+      "comments_may_be_incomplete": false
+    },
+    {
+      "rank": 121,
+      "post_id": "vn5yhw",
+      "file": "../../threads/f4800cde80622233/vn5yhw.json",
+      "comments_saved": 8,
+      "comments_may_be_incomplete": false
+    },
+    {
+      "rank": 122,
+      "post_id": "ty3gmy",
+      "file": "../../threads/f4800cde80622233/ty3gmy.json",
+      "comments_saved": 7,
+      "comments_may_be_incomplete": false
+    },
+    {
+      "rank": 123,
+      "post_id": "tnk9je",
+      "file": "../../threads/f4800cde80622233/tnk9je.json",
+      "comments_saved": 17,
+      "comments_may_be_incomplete": false
+    },
+    {
+      "rank": 124,
+      "post_id": "t01681",
+      "file": "../../threads/f4800cde80622233/t01681.json",
+      "comments_saved": 13,
+      "comments_may_be_incomplete": false
+    },
+    {
+      "rank": 125,
+      "post_id": "szycfb",
+      "file": "../../threads/f4800cde80622233/szycfb.json",
+      "comments_saved": 2,
+      "comments_may_be_incomplete": false
+    },
+    {
+      "rank": 126,
+      "post_id": "rzdm9a",
+      "file": "../../threads/f4800cde80622233/rzdm9a.json",
+      "comments_saved": 3,
+      "comments_may_be_incomplete": false
+    },
+    {
+      "rank": 127,
+      "post_id": "rrc0rb",
+      "file": "../../threads/f4800cde80622233/rrc0rb.json",
+      "comments_saved": 4,
+      "comments_may_be_incomplete": false
+    },
+    {
+      "rank": 128,
+      "post_id": "rfy1gk",
+      "file": "../../threads/f4800cde80622233/rfy1gk.json",
+      "comments_saved": 10,
+      "comments_may_be_incomplete": false
+    },
+    {
+      "rank": 129,
+      "post_id": "r2erlz",
+      "file": "../../threads/f4800cde80622233/r2erlz.json",
+      "comments_saved": 3,
+      "comments_may_be_incomplete": false
+    },
+    {
+      "rank": 130,
+      "post_id": "qiudl1",
+      "file": "../../threads/f4800cde80622233/qiudl1.json",
+      "comments_saved": 5,
+      "comments_may_be_incomplete": false
+    },
+    {
+      "rank": 131,
+      "post_id": "qitm30",
+      "file": "../../threads/f4800cde80622233/qitm30.json",
+      "comments_saved": 0,
+      "comments_may_be_incomplete": false
+    },
+    {
+      "rank": 132,
+      "post_id": "pue1vk",
+      "file": "../../threads/f4800cde80622233/pue1vk.json",
+      "comments_saved": 19,
+      "comments_may_be_incomplete": false
+    },
+    {
+      "rank": 133,
+      "post_id": "plx9bq",
+      "file": "../../threads/f4800cde80622233/plx9bq.json",
+      "comments_saved": 44,
+      "comments_may_be_incomplete": false
+    },
+    {
+      "rank": 134,
+      "post_id": "pfw8xj",
+      "file": "../../threads/f4800cde80622233/pfw8xj.json",
+      "comments_saved": 12,
+      "comments_may_be_incomplete": false
+    },
+    {
+      "rank": 135,
+      "post_id": "p3x7qm",
+      "file": "../../threads/f4800cde80622233/p3x7qm.json",
+      "comments_saved": 18,
+      "comments_may_be_incomplete": false
+    },
+    {
+      "rank": 136,
+      "post_id": "ox5oh0",
+      "file": "../../threads/f4800cde80622233/ox5oh0.json",
+      "comments_saved": 11,
+      "comments_may_be_incomplete": true
+    },
+    {
+      "rank": 137,
+      "post_id": "ouc9xd",
+      "file": "../../threads/f4800cde80622233/ouc9xd.json",
+      "comments_saved": 17,
+      "comments_may_be_incomplete": false
+    },
+    {
+      "rank": 138,
+      "post_id": "ns6ofq",
+      "file": "../../threads/f4800cde80622233/ns6ofq.json",
+      "comments_saved": 17,
+      "comments_may_be_incomplete": false
+    },
+    {
+      "rank": 139,
+      "post_id": "nmm07a",
+      "file": "../../threads/f4800cde80622233/nmm07a.json",
+      "comments_saved": 6,
+      "comments_may_be_incomplete": true
+    },
+    {
+      "rank": 140,
+      "post_id": "mg7sa1",
+      "file": "../../threads/f4800cde80622233/mg7sa1.json",
+      "comments_saved": 4,
+      "comments_may_be_incomplete": false
+    },
+    {
+      "rank": 141,
+      "post_id": "m2uc06",
+      "file": "../../threads/f4800cde80622233/m2uc06.json",
+      "comments_saved": 28,
+      "comments_may_be_incomplete": true
+    },
+    {
+      "rank": 142,
+      "post_id": "lni71v",
+      "file": "../../threads/f4800cde80622233/lni71v.json",
+      "comments_saved": 17,
+      "comments_may_be_incomplete": false
+    },
+    {
+      "rank": 143,
+      "post_id": "lkb7lg",
+      "file": "../../threads/f4800cde80622233/lkb7lg.json",
+      "comments_saved": 8,
+      "comments_may_be_incomplete": false
+    },
+    {
+      "rank": 144,
+      "post_id": "le0c1z",
+      "file": "../../threads/f4800cde80622233/le0c1z.json",
+      "comments_saved": 12,
+      "comments_may_be_incomplete": true
+    },
+    {
+      "rank": 145,
+      "post_id": "kzt4cf",
+      "file": "../../threads/f4800cde80622233/kzt4cf.json",
+      "comments_saved": 2,
+      "comments_may_be_incomplete": false
+    },
+    {
+      "rank": 146,
+      "post_id": "kjl4uw",
+      "file": "../../threads/f4800cde80622233/kjl4uw.json",
+      "comments_saved": 6,
+      "comments_may_be_incomplete": false
+    },
+    {
+      "rank": 147,
+      "post_id": "jytm0a",
+      "file": "../../threads/f4800cde80622233/jytm0a.json",
+      "comments_saved": 3,
+      "comments_may_be_incomplete": false
+    },
+    {
+      "rank": 148,
+      "post_id": "jtcx2h",
+      "file": "../../threads/f4800cde80622233/jtcx2h.json",
+      "comments_saved": 20,
+      "comments_may_be_incomplete": false
+    },
+    {
+      "rank": 149,
+      "post_id": "jg0qwz",
+      "file": "../../threads/f4800cde80622233/jg0qwz.json",
+      "comments_saved": 11,
+      "comments_may_be_incomplete": false
+    },
+    {
+      "rank": 150,
+      "post_id": "j3jv3t",
+      "file": "../../threads/f4800cde80622233/j3jv3t.json",
+      "comments_saved": 40,
+      "comments_may_be_incomplete": false
+    },
+    {
+      "rank": 151,
+      "post_id": "iwr4pc",
+      "file": "../../threads/f4800cde80622233/iwr4pc.json",
+      "comments_saved": 5,
+      "comments_may_be_incomplete": false
+    }
+  ]
+}

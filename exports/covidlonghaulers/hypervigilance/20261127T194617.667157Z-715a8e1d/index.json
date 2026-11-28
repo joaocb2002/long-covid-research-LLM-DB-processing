@@ -1,0 +1,146 @@
+{
+  "subreddit": "covidlonghaulers",
+  "query": "hypervigilance",
+  "source": "arctic-shift",
+  "search": {
+    "method": "archive_history_local_phrase",
+    "records_scanned": 123510,
+    "notes": [],
+    "archive_snapshot_at": "2026-11-25T19:44:32.783651+00:00"
+  },
+  "after": null,
+  "collected_at": "2026-11-27T19:46:17.667157+00:00",
+  "post_limit": null,
+  "comment_limit": null,
+  "include_usernames": true,
+  "matching_posts_fetched": 18,
+  "status": "finished",
+  "results": [
+    {
+      "rank": 1,
+      "post_id": "1vpt8wq",
+      "file": "../../threads/f4800cde80622233/1vpt8wq.json",
+      "comments_saved": 12,
+      "comments_may_be_incomplete": false
+    },
+    {
+      "rank": 2,
+      "post_id": "ycyr1o",
+      "file": "../../threads/f4800cde80622233/ycyr1o.json",
+      "comments_saved": 6,
+      "comments_may_be_incomplete": false
+    },
+    {
+      "rank": 3,
+      "post_id": "l3zlmr",
+      "file": "../../threads/f4800cde80622233/l3zlmr.json",
+      "comments_saved": 12,
+      "comments_may_be_incomplete": false
+    },
+    {
+      "rank": 4,
+      "post_id": "1wbr758",
+      "file": "../../threads/f4800cde80622233/1wbr758.json",
+      "comments_saved": 61,
+      "comments_may_be_incomplete": false
+    },
+    {
+      "rank": 5,
+      "post_id": "1uc1jhc",
+      "file": "../../threads/f4800cde80622233/1uc1jhc.json",
+      "comments_saved": 5,
+      "comments_may_be_incomplete": false
+    },
+    {
+      "rank": 6,
+      "post_id": "1twtjyw",
+      "file": "../../threads/f4800cde80622233/1twtjyw.json",
+      "comments_saved": 15,
+      "comments_may_be_incomplete": false
+    },
+    {
+      "rank": 7,
+      "post_id": "1sied4o",
+      "file": "../../threads/f4800cde80622233/1sied4o.json",
+      "comments_saved": 2,
+      "comments_may_be_incomplete": false
+    },
+    {
+      "rank": 8,
+      "post_id": "1s0c0an",
+      "file": "../../threads/f4800cde80622233/1s0c0an.json",
+      "comments_saved": 10,
+      "comments_may_be_incomplete": false
+    },
+    {
+      "rank": 9,
+      "post_id": "1rj2jzf",
+      "file": "../../threads/f4800cde80622233/1rj2jzf.json",
+      "comments_saved": 53,
+      "comments_may_be_incomplete": false
+    },
+    {
+      "rank": 10,
+      "post_id": "1pfowo8",
+      "file": "../../threads/f4800cde80622233/1pfowo8.json",
+      "comments_saved": 43,
+      "comments_may_be_incomplete": false
+    },
+    {
+      "rank": 11,
+      "post_id": "1kxjtek",
+      "file": "../../threads/f4800cde80622233/1kxjtek.json",
+      "comments_saved": 19,
+      "comments_may_be_incomplete": false
+    },
+    {
+      "rank": 12,
+      "post_id": "1juvxns",
+      "file": "../../threads/f4800cde80622233/1juvxns.json",
+      "comments_saved": 19,
+      "comments_may_be_incomplete": false
+    },
+    {
+      "rank": 13,
+      "post_id": "1jl0lqh",
+      "file": "../../threads/f4800cde80622233/1jl0lqh.json",
+      "comments_saved": 6,
+      "comments_may_be_incomplete": false
+    },
+    {
+      "rank": 14,
+      "post_id": "1iq7yqo",
+      "file": "../../threads/f4800cde80622233/1iq7yqo.json",
+      "comments_saved": 5,
+      "comments_may_be_incomplete": false
+    },
+    {
+      "rank": 15,
+      "post_id": "1i26mfl",
+      "file": "../../threads/f4800cde80622233/1i26mfl.json",
+      "comments_saved": 2,
+      "comments_may_be_incomplete": false
+    },
+    {
+      "rank": 16,
+      "post_id": "12gvz0c",
+      "file": "../../threads/f4800cde80622233/12gvz0c.json",
+      "comments_saved": 62,
+      "comments_may_be_incomplete": false
+    },
+    {
+      "rank": 17,
+      "post_id": "xca68c",
+      "file": "../../threads/f4800cde80622233/xca68c.json",
+      "comments_saved": 8,
+      "comments_may_be_incomplete": false
+    },
+    {
+      "rank": 18,
+      "post_id": "nxkak5",
+      "file": "../../threads/f4800cde80622233/nxkak5.json",
+      "comments_saved": 95,
+      "comments_may_be_incomplete": false
+    }
+  ]
+}
