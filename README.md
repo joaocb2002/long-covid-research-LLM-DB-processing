@@ -2,11 +2,16 @@
 
 A snapshot of posts and comments from r/covidlonghaulers, with a Python collector for repeating the collection workflow. The November 2026 dataset has **17,140 unique posts**, **364,009 comments**, and **32,401 distinct author IDs** across posts and comments.
 
-## Use the dataset
+## Start here
 
-Start with [exports/README.md](exports/README.md) for the file layout, identifiers, and counts by query. Each thread lives in one JSON file. The query indexes keep the rank for each match and point back to the shared thread. Query terms are in [backfill_queries.txt](backfill_queries.txt).
+| What you want to do | Where to start |
+| --- | --- |
+| Analyze the published threads offline | [Dataset layout, fields, and example](exports/README.md) |
+| Review the collection and selection rules | [Collection protocol](PIPELINE.md) |
+| Check counts and decisions from the original run | [Collection statistics](COLLECTION_STATS.md) |
+| Reuse or change the search phrases | [Query list](backfill_queries.txt) |
 
-The included snapshot can be analyzed offline. It covers selected posts dated July 2020 through November 2026. The export includes usernames, Reddit links, and personal health narratives. [Collection stats](COLLECTION_STATS.md) · [Collection methodology](PIPELINE.md)
+The published export is pinned to Git commit `8b6ddfe3`. It includes usernames where available, Reddit links, and personal health narratives.
 
 ## Reproduce the collection workflow
 
@@ -18,7 +23,7 @@ python3 -m venv .venv
 .venv/bin/python -m unittest discover -v
 ```
 
-Run the collector against Arctic Shift. The following command writes to `work/` so the included snapshot stays available for comparison. Edit the query list or repeat `--query 'search term'` to supply your own terms.
+This command repeats the published collection settings against the archive available today and writes into Git-ignored `work/`.
 
 ```bash
 .venv/bin/python -u collect_threads.py r/covidlonghaulers --archive --comprehensive \
@@ -26,9 +31,11 @@ Run the collector against Arctic Shift. The following command writes to `work/` 
   --output-dir work --stats-file work/COLLECTION_STATS.md
 ```
 
-The collector saves each page and its checkpoint together. Press **Ctrl+C** to stop. Run the same command again to pick up where you left off, using the same output folder. New runs depend on what Arctic Shift serves at the time. The archived JSON files in this repository are the fixed November 2026 snapshot.
+Supply custom terms in a UTF-8 file with one phrase per line, or replace `--queries-file backfill_queries.txt` with repeated `--query 'search phrase'` flags. Comprehensive mode requires at least one query. Omit `--include-usernames` to omit the `author` and `reddit_author_id` fields from your JSON export.
 
-For a smaller search, use `collect_threads.py --help` and omit `--comprehensive`. For a list of posts in JSONL or plain text, or to parse saved Old Reddit HTML, use `fetch_posts.py --help`. The archived collector uses no Reddit credentials. Live Reddit mode requires a token from an approved client in `REDDIT_ACCESS_TOKEN`. [Arctic Shift API](https://github.com/ArthurHeitmann/arctic_shift/blob/master/api/README.md)
+The collector runs in the foreground. Press **Ctrl+C** to stop and rerun the same command to resume from the last saved page. Keep the output directory and settings. A new output directory starts a fresh archive scan. [Checkpoint and retry rules](PIPELINE.md#5-checkpoints-and-retries)
+
+For a smaller archive thread search, omit `--comprehensive` and `--stats-file`. To export posts as JSONL or plain text, search without a term, or import saved Old Reddit HTML, use `fetch_posts.py --help`. Both scripts use Arctic Shift with `--archive` and require no Reddit credentials in that mode. Live Reddit mode uses the `REDDIT_ACCESS_TOKEN` environment variable.
 
 To compute collection counts from a locally collected SQLite database, run:
 
@@ -36,7 +43,13 @@ To compute collection counts from a locally collected SQLite database, run:
 .venv/bin/python dataset_stats.py r/covidlonghaulers --output-dir work
 ```
 
-The hidden SQLite cache contains a broader set of posts, saved comments, and the key for generating stable author IDs. The repository contains the finalized export and its indexes. Keep the local cache if you want to add queries without downloading the post history again.
+Pass the same `--queries-file` and `--after` to the stats command if you changed them. If you supplied terms with `--query`, put them in a one-phrase-per-line file for the stats command. To write a Markdown report, add `--update-markdown work/COLLECTION_STATS.md` and pass `--limit` if you capped posts per query.
+
+## What can be reproduced
+
+A clone is sufficient to repeat analyses of the published 17,140 threads, check the existing query groups, or import them into an analysis database. The original November 2026 SQLite checkpoint is local. It contains 102,510 retained posts, including posts outside the 11 published query groups, plus the downloaded comments, resume state, and the author-ID key. Starting a fresh run repeats the protocol against the archive available at run time, so results can change.
+
+On the collection machine, point `--output-dir` to `exports` and supply new phrases to reuse the original checkpoint. The collector writes new indexes and any newly selected thread files there, and fetches comments only when it has no completed copy. Use a separate report path if you pass `--stats-file`. [Working files and identifiers](exports/README.md)
 
 ## License and dataset attribution
 

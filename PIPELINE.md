@@ -1,31 +1,35 @@
-# How the dataset is built
+# Archive collection protocol
 
-The full-history run reads Reddit posts from Arctic Shift and stores them in a local SQLite database. See the [README](README.md) for commands and [COLLECTION_STATS.md](COLLECTION_STATS.md) for counts.
+This protocol describes `collect_threads.py --archive --comprehensive`, the mode used for the published r/covidlonghaulers dataset. [Commands](README.md#reproduce-the-collection-workflow) · [Original run and counts](COLLECTION_STATS.md)
 
-## 1. Scan and save posts
+## 1. Inputs and scan scope
 
-The collector works backward through the subreddit archive, in batches of up to 100 records. It validates the page and removes repeated IDs from the overlap with the previous page before counting scanned records. A malformed page raises an error.
+The inputs are a subreddit and a list of search phrases. The scan starts at a UTC cutoff set when the checkpoint is first created and works backward through Arctic Shift's `/api/posts/search` in pages of up to 100 records. By default it goes as far back as the archive returns data. An optional `--after YYYY-MM-DD` sets the lower date bound. The original run used the [11 published phrases](backfill_queries.txt) and had no lower date bound or post or comment cap.
 
-The collector skips a post when its removal category is set, its body is exactly `[removed]` or `[deleted]`, its title or ID is empty, or its subreddit differs from the requested one. A malformed Reddit ID on a remaining record raises an error. An empty body is allowed. SQLite keeps one record per Reddit post ID. [Validation](archive_history.py#L24) · [Filtering](fetch_posts.py#L234) · [Saving](collect_threads.py#L128)
+Pages recheck the last timestamp to pick up other records from the same second. IDs repeated at that boundary are removed before counting scanned records. If a single second fills the page and the cursor cannot advance, the collector moves past that second and records a possible coverage gap. Pages with an invalid shape, a non-string ID, or a missing or nonnumeric timestamp stop the run. [Pagination and validation](archive_history.py#L24)
 
-Each saved post has a title, optional body, author username and IDs when available, posting date, Reddit link, and available metadata such as score, flair, and reported comment count.
+## 2. Retain and select posts
 
-## 2. Match your queries
+The collector skips a post if its removal category is set, its body is exactly `[removed]` or `[deleted]`, its title or ID is empty, or it belongs to another subreddit. It keeps posts with an empty body. An invalid Reddit ID on an otherwise eligible post stops the run. SQLite stores one record per post ID. [Post filtering](fetch_posts.py#L238) · [Saving posts](collect_threads.py#L124)
 
-After the scan finishes, local Python checks the title and body for each phrase in the run's query list. It matches consecutive whole words and ignores case and punctuation. `fight or flight` and `fight-or-flight` give identical results. Title matches rank first, followed by body matches and then newer posts. The full-history run selects every match by default.
+After the scan, Python case-folds and splits the query, title, and body into sequences of letters and numbers. It checks for the same consecutive whole words within either field. For example, `fight or flight` and `fight-or-flight` give identical matches. Ranking sorts by title match, then body match, then newest creation time, then descending post ID for ties. Every match is selected unless `--limit` caps the number per query. [Phrase normalization](fetch_posts.py#L285) · [Matching and ranking](collect_threads.py#L400)
 
 ## 3. Fetch comments and export threads
 
-The collector uses Arctic Shift’s comment search, which accepts one post ID per request. The first page requests up to 25 comments if the post reports fewer than 25, up to 50 if it reports 25–49, and up to 100 otherwise. If that page fills up, the collector asks for up to 100 comments per subsequent page and continues to the end. It also checks posts that report zero comments. [Arctic Shift API](https://github.com/ArthurHeitmann/arctic_shift/blob/master/api/README.md#posts-and-comments)
+For each selected post, the collector pages through Arctic Shift's `/api/comments/search` in ascending creation time, one post ID per request. It checks posts that report zero comments. The first page requests up to 25 comments for reported counts of 0–24, up to 50 for 25–49, and up to 100 otherwise. Subsequent pages request up to 100. Pagination stops when the archive returns fewer rows than requested. The reported count only sets the initial page size and helps flag possible gaps. [Comment collection](collect_threads.py#L273)
 
-It skips comments with an invalid ID, an empty or missing text body, or a body equal to `[removed]` or `[deleted]`. It keeps the parent ID for each reply. SQLite stores each post and its downloaded comments once. Later queries reuse those comments by post ID.
+After page validation, the collector skips comments with an invalid ID, an empty or non-string body, or a body exactly equal to `[removed]` or `[deleted]`. SQLite keeps one copy per post ID and comment ID. The JSON preserves each reply's parent ID. A thread is flagged for possible gaps if pagination records a coverage note or the saved count is below the post's reported count.
 
-Each query gets a ranked `index.json` under `exports/<subreddit>/<search-term>/<run>/`. Its `file` entries point to shared JSON files under `exports/<subreddit>/threads/`. The thread file contains the post, its saved comments, and any coverage flags. Several queries can point to the same file. The index keeps each query's rank. Resolve each `file` path relative to the folder containing its index.
+The collector reuses existing thread files within the same archive snapshot and username setting. If a thread file needs rebuilding, completed comments are read from SQLite. Each query writes its own ranked index of references. [Export layout](exports/README.md#file-layout)
 
-## 4. Resume and measure progress
+## 4. Author identifiers
 
-The collector saves each page and its checkpoint together in `exports/<subreddit>/.archive-dataset/dataset.sqlite3`. It spaces requests by at least two seconds. After an isolated query timeout, it reduces the page size and waits 16–20 seconds before the normal pause. Repeated failures and explicit `Retry-After` instructions can extend the wait. On HTTP 429, it also follows the server's rate-limit reset headers.
+The collector assigns `author_id` using HMAC-SHA256 on the case-folded username and a random 32-byte key stored in the checkpoint. The same key and username produce the same ID across posts and comments. Absent or deleted usernames get a null ID. `--include-usernames` also exports the source username and Reddit account ID when available. It was enabled for the published snapshot. [Author fields](collect_threads.py#L183) · [How to use them](exports/README.md#identifiers-and-comment-coverage)
 
-Keep the query list and output directory for the run. Press **Ctrl+C** in the collector terminal to stop, and rerun the same command to continue from the database checkpoint.
+## 5. Checkpoints and retries
 
-[COLLECTION_STATS.md](COLLECTION_STATS.md) records the scanned, saved, matched, and exported counts. Update this guide when a collection rule or workflow step changes.
+The working database is `<output-dir>/<subreddit>/.archive-dataset/dataset.sqlite3`. SQLite commits each page with its cursor in one transaction. One collector can write per database. Query indexes are refreshed every 25 completed threads and on exit when possible. Rerun the same command after an interruption to reuse the saved pages and exports.
+
+The collector waits two seconds before each archive request. It retries the same page after network errors, HTTP 408, HTTP 429, HTTP 5xx, or an Arctic Shift query timeout reported as HTTP 422. Backoff starts at 15 seconds, or 60 for HTTP 429, doubles on successive failures to a 900-second base ceiling, and adds 1–5 seconds of jitter. Longer server waits take precedence. A query timeout also halves the page size down to 10 on successive retries, then resets it to the normal size after success. The retry deadline survives a restart. Other errors stop the collector. [Retry logic](archive_history.py#L110) · [HTTP handling](fetch_posts.py#L82)
+
+With `--stats-file`, the collector updates the report after the post scan and after exports finish. Run [the stats command](README.md#reproduce-the-collection-workflow) to check progress from the saved checkpoint.

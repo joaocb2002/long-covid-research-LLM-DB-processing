@@ -1,10 +1,14 @@
 # Collection statistics for r/covidlonghaulers
 
-The tables in this file use the cleaned query list in `backfill_queries.txt`. The [pipeline guide](PIPELINE.md) defines the collection rules. Refresh the current counts from the local database with:
+This report records the November 2026 run using [the final query list](backfill_queries.txt). The archive scan started on **November 25, 2026 at 19:44:32 UTC**. The [collection protocol](PIPELINE.md) defines the filters, matching, pagination, and checkpoints.
+
+To print counts from the original local checkpoint, run this from the repository root.
 
 ```bash
-.venv/bin/python dataset_stats.py r/covidlonghaulers --update-markdown COLLECTION_STATS.md
+.venv/bin/python dataset_stats.py r/covidlonghaulers --output-dir exports
 ```
+
+For a new run, use its own output directory and query list. The [export guide](exports/README.md) lists the counts available from the GitHub JSON files alone.
 
 ## Archive estimate
 
@@ -61,13 +65,13 @@ Saved post dates run from 2020-07-24 to 2026-11-25 (UTC).
 | dyspnea | 135 | 92 | 135 | 135 |
 | hypervigilance | 18 | 4 | 18 | 18 |
 
-There are **21,010 selections across queries**. A post counts once in each query it matches. Export counts use the exact query labels shown above. Several queries can link to one shared thread file.
+There are **21,010 selections across queries**. A post counts once in each query it matches. “Only this query” counts posts that match no other phrase in the final list. “Threads exported” counts distinct post IDs with a saved file for that query. Several queries can link to one shared thread file.
 
 <!-- dataset-stats:end -->
 
 ## Collection notes
 
-- The full post scan finished on November 26, 2026. The **21,000-record difference** between scanned records and distinct saved posts combines skipped records and repeated IDs. Per-rule counts are unavailable for this scan. A post counts as having body text if any text remains after trimming whitespace.
+- The post scan finished on November 26, 2026. “Archive records scanned” counts rows after dropping duplicates carried over from page boundaries. The **21,000-record difference** between scanned and retained records combines skipped records and repeated IDs. Per-rule counts are unavailable for this scan. A post counts as having body text if any text remains after trimming whitespace. Batch totals count successfully processed pages.
 - At **58,065 records scanned**, with the oldest saved post dated **September 8, 2023**, `fight-or-flight` matched **389** posts. The completed scan added **228** matches, giving **617**. The cleaned query `fight or flight` matches those same posts. The removed typo `headcahes` matched **0** posts.
 - The old `fight-or-flight` export stopped at **570 of 617** threads. The canonical `fight or flight` export can reuse those completed threads. The live table counts entries by exact query label.
 - On November 26, 2026, **716 existing thread exports** were moved into **708 shared JSON files**. Their content and per-query ranks were verified. The conversion removed **8 duplicate thread bodies**.
