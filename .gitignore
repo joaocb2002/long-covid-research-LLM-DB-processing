@@ -11,3 +11,11 @@ __pycache__/
 !/exports/covidlonghaulers/
 /exports/covidlonghaulers/.archive-dataset/
 /exports/covidlonghaulers/fight-or-flight/20261126T133623.835074Z-2ea1b8f1/
+
+# Local configuration, clinical references and working databases.
+/.aws/
+/.codex/
+/.agents/
+/clinical/
+*.sqlite3
+*.sqlite3-*

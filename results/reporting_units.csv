@@ -1,0 +1,9 @@
+measure,count
+processed_distinct_accounts,32401
+fully_reviewed_distinct_accounts,32401
+relevant_distinct_accounts,23340
+relevant_messages,178705
+observations,618097
+unattributable_messages_with_findings,977
+unattributable_observations,3489
+episode_links,65053

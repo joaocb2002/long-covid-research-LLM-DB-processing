@@ -1,0 +1,57 @@
+highest_inclusive_overlap,name_scope,treatment,response_or_actual_use,distinct_accounts,relevant_messages,observations,unattributable_messages
+all,named,cetirizine,actual_use,935,2087,2174,3
+all,named,cetirizine,adverse_reported,117,170,175,0
+all,named,cetirizine,benefit,266,562,575,0
+all,named,cetirizine,mixed,45,57,57,0
+all,named,cetirizine,no_benefit,97,117,118,0
+all,named,cetirizine,temporary,24,32,32,0
+all,named,cetirizine,unknown,671,1293,1311,3
+all,named,cetirizine,worsening,66,81,81,0
+all,named,famotidine,actual_use,1087,2259,2333,18
+all,named,famotidine,adverse_reported,117,152,155,0
+all,named,famotidine,benefit,226,408,412,3
+all,named,famotidine,mixed,33,34,34,0
+all,named,famotidine,no_benefit,81,93,93,1
+all,named,famotidine,temporary,13,16,16,0
+all,named,famotidine,unknown,870,1632,1670,14
+all,named,famotidine,worsening,85,105,108,0
+all,named,low-dose naltrexone,actual_use,1334,3663,3888,8
+all,named,low-dose naltrexone,adverse_reported,391,644,673,3
+all,named,low-dose naltrexone,benefit,585,1394,1415,6
+all,named,low-dose naltrexone,mixed,159,212,214,0
+all,named,low-dose naltrexone,no_benefit,203,274,276,0
+all,named,low-dose naltrexone,temporary,37,49,49,1
+all,named,low-dose naltrexone,unknown,755,1518,1528,2
+all,named,low-dose naltrexone,worsening,227,393,406,0
+all,named,magnesium,actual_use,1442,2388,2418,16
+all,named,magnesium,adverse_reported,60,75,75,0
+all,named,magnesium,benefit,299,428,429,3
+all,named,magnesium,mixed,28,29,29,0
+all,named,magnesium,no_benefit,102,112,112,0
+all,named,magnesium,temporary,10,12,13,0
+all,named,magnesium,unknown,1131,1753,1760,13
+all,named,magnesium,worsening,55,75,75,0
+all,named,n-acetylcysteine,actual_use,848,1511,1554,8
+all,named,n-acetylcysteine,adverse_reported,108,129,131,0
+all,named,n-acetylcysteine,benefit,154,260,260,1
+all,named,n-acetylcysteine,mixed,25,28,28,0
+all,named,n-acetylcysteine,no_benefit,64,71,72,1
+all,named,n-acetylcysteine,temporary,12,18,18,0
+all,named,n-acetylcysteine,unknown,657,1061,1076,6
+all,named,n-acetylcysteine,worsening,82,98,100,0
+all,named,rest,actual_use,907,1320,1333,8
+all,named,rest,adverse_reported,7,7,7,0
+all,named,rest,benefit,291,371,372,1
+all,named,rest,mixed,7,7,7,0
+all,named,rest,no_benefit,48,51,51,0
+all,named,rest,temporary,6,6,6,0
+all,named,rest,unknown,657,882,890,7
+all,named,rest,worsening,6,7,7,0
+all,named,vitamin d,actual_use,1297,1917,1948,14
+all,named,vitamin d,adverse_reported,61,74,75,0
+all,named,vitamin d,benefit,131,163,165,1
+all,named,vitamin d,mixed,10,11,11,1
+all,named,vitamin d,no_benefit,68,76,76,1
+all,named,vitamin d,temporary,4,4,4,0
+all,named,vitamin d,unknown,1129,1607,1619,11
+all,named,vitamin d,worsening,57,72,73,0

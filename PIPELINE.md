@@ -1,6 +1,6 @@
 # Archive collection protocol
 
-This protocol describes `collect_threads.py --archive --comprehensive`, the mode used for the published r/covidlonghaulers dataset. [Commands](README.md#reproduce-the-collection-workflow) · [Original run and counts](COLLECTION_STATS.md)
+This protocol describes `collect_threads.py --archive --comprehensive`, the mode used for the published r/covidlonghaulers dataset. [Commands](docs/reproducibility.md#collection-workflow) · [Original run and counts](COLLECTION_STATS.md)
 
 ## 1. Inputs and scan scope
 
@@ -32,4 +32,4 @@ The working database is `<output-dir>/<subreddit>/.archive-dataset/dataset.sqlit
 
 The collector waits two seconds before each archive request. It retries the same page after network errors, HTTP 408, HTTP 429, HTTP 5xx, or an Arctic Shift query timeout reported as HTTP 422. Backoff starts at 15 seconds, or 60 for HTTP 429, doubles on successive failures to a 900-second base ceiling, and adds 1–5 seconds of jitter. Longer server waits take precedence. A query timeout also halves the page size down to 10 on successive retries, then resets it to the normal size after success. The retry deadline survives a restart. Other errors stop the collector. [Retry logic](archive_history.py#L110) · [HTTP handling](fetch_posts.py#L82)
 
-With `--stats-file`, the collector updates the report after the post scan and after exports finish. Run [the stats command](README.md#reproduce-the-collection-workflow) to check progress from the saved checkpoint.
+With `--stats-file`, the collector updates the report after the post scan and after exports finish. Run [the stats command](docs/reproducibility.md#collection-workflow) to check progress from the saved checkpoint.

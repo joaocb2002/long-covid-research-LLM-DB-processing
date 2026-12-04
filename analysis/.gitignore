@@ -1,0 +1,6 @@
+/state/
+/batches/
+/results/
+# Original task contains private clinical filenames. Correction code embeds evidence.
+/specification.txt
+/quality.py

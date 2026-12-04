@@ -1,56 +1,70 @@
-# long-covid-research-LLM-DB-processing
+# Long COVID symptom reports in r/covidlonghaulers
 
-A snapshot of posts and comments from r/covidlonghaulers, with a Python collector for repeating the collection workflow. The November 2026 dataset has **17,140 unique posts**, **364,009 comments**, and **32,401 distinct author IDs** across posts and comments.
+This descriptive companion to an individual Long COVID case report asks how often Reddit accounts described persistent bodily alarm, diffuse discomfort and unusually prominent internal sensations together. The clinical case report is the primary work. The figures here describe a November 2026 archive snapshot.
 
-## Start here
+## From archive records to reviewed messages
 
-| What you want to do | Where to start |
-| --- | --- |
-| Analyze the published threads offline | [Dataset layout, fields, and example](exports/README.md) |
-| Review the collection and selection rules | [Collection protocol](PIPELINE.md) |
-| Check counts and decisions from the original run | [Collection statistics](COLLECTION_STATS.md) |
-| Reuse or change the search phrases | [Query list](backfill_queries.txt) |
+We scanned 123,510 archive records and retained 102,510 distinct posts after filtering and deduplication. The 21,000-record difference includes repeated IDs and skipped records, such as removed posts or posts lacking a title. The original scan did not record how many fell into each category. [Collection record](COLLECTION_STATS.md)
 
-The published export is pinned to Git commit `8b6ddfe3`. It includes usernames where available, Reddit links, and personal health narratives.
+We selected **all 17,140 posts whose title or body matched at least one of the 11 search phrases**, or **16.7% of the 102,510 retained posts**. This percentage describes what the search selected. Other posts could describe similar experiences in different words. In each selected thread, the analysis also reviewed every saved comment, including replies that used none of the phrases. [Search phrases](backfill_queries.txt) · [Matching rules](PIPELINE.md)
 
-## Reproduce the collection workflow
+| Collection step | Count | What was counted |
+|---|---:|---|
+| Archive post records scanned | 123,510 | Records encountered during the subreddit scan |
+| Distinct subreddit posts retained | 102,510 | Unique posts in the collected archive frame after filtering |
+| Posts selected by 11 title/body phrases | 17,140 | Unique threads across 21,010 overlapping query memberships |
+| Associated comments saved | 364,009 | All saved comments in those threads, including replies without a search phrase |
+| Posts and comments reviewed | 381,149 | All primary messages across 2,681 accepted batches |
+| Distinct accounts in the selected corpus | 32,401 | Non-null account IDs across posts and comments |
 
-Use **Python 3.10+** on Linux or macOS. On Ubuntu or Debian, install `python3-venv` if the system Python lacks `venv` support. From the repository root, create a new environment and run the offline tests.
+Extraction recorded at least one observation in **178,705 messages**. **23,340 accounts** had an observation of any coded type, including associated symptoms, uncertain descriptions and explicit denials. Messages without an account ID contribute to message and observation totals. Account counts exclude them. [Coverage](results/coverage.csv) · [Reporting units](results/reporting_units.csv)
 
-```bash
-python3 -m venv .venv
-.venv/bin/python -m pip install -r requirements.txt
-.venv/bin/python -m unittest discover -v
-```
+## Which features did accounts describe?
 
-This command repeats the published collection settings against the archive available today and writes into Git-ignored `work/`.
+| Domain | Meaning in this analysis | Accounts with the feature |
+|---|---|---:|
+| A · Persistent bodily alarm | Sustained or repeatedly sustained bodily alarm, feeling physically on edge or involuntary hypervigilance | 3,677 |
+| B · Diffuse bodily discomfort | Widespread discomfort, tension or pain, including difficulty feeling physically comfortable | 4,256 |
+| C · Heightened internal bodily awareness | Unusually prominent or intrusive awareness of bodily processes such as breathing, heartbeat or digestion | 1,927 |
 
-```bash
-.venv/bin/python -u collect_threads.py r/covidlonghaulers --archive --comprehensive \
-  --queries-file backfill_queries.txt --include-usernames \
-  --output-dir work --stats-file work/COLLECTION_STATS.md
-```
+The primary analysis included clear reports, reasonable interpretations of informal or incomplete wording, and replies endorsing another writer’s description within an identifiable scope. A mention of anxiety alone could not establish bodily alarm. Fatigue, post-exertional malaise (PEM), cognitive complaints, sleep disturbance and conscious worry could all be present alongside the core features. [Extraction protocol](analysis/protocol-v1.md)
 
-Supply custom terms in a UTF-8 file with one phrase per line, or replace `--queries-file backfill_queries.txt` with repeated `--query 'search phrase'` flags. Comprehensive mode requires at least one query. Omit `--include-usernames` to omit the `author` and `reddit_author_id` fields from your JSON export.
+### How often did the features occur together?
 
-The collector runs in the foreground. Press **Ctrl+C** to stop and rerun the same command to resume from the last saved page. Keep the output directory and settings. A new output directory starts a fresh archive scan. [Checkpoint and retry rules](PIPELINE.md#5-checkpoints-and-retries)
+Each account contributed its largest supported set of core features in a coherent personal presentation. Statements across messages could be joined when the writer’s narrative supported continuity.
 
-For a smaller archive thread search, omit `--comprehensive` and `--stats-file`. To export posts as JSONL or plain text, search without a term, or import saved Old Reddit HTML, use `fetch_posts.py --help`. Both scripts use Arctic Shift with `--archive` and require no Reddit credentials in that mode. Live Reddit mode uses the `REDDIT_ACCESS_TOKEN` environment variable.
+| Highest overlap within a presentation | Accounts with exactly this many | Accounts with at least this many |
+|---|---:|---:|
+| One domain | 5,993 | 7,166 |
+| Two domains | 1,027 | 1,173 |
+| Three domains | **146** | **146** |
 
-To compute collection counts from a locally collected SQLite database, run:
+The last column is cumulative. Across all coherent presentations, **793 accounts** described A with B, **358** described A with C and **393** described B with C. These pairs can overlap and include accounts with all three. Counting features anywhere in an account’s history gives **545** with A, B and C, even if they appeared in different presentations. [Overlap distribution](results/overlap.csv) · [Core combinations](results/core_combinations.csv)
 
-```bash
-.venv/bin/python dataset_stats.py r/covidlonghaulers --output-dir work
-```
+### What else did writers report?
 
-Pass the same `--queries-file` and `--after` to the stats command if you changed them. If you supplied terms with `--query`, put them in a one-phrase-per-line file for the stats command. To write a Markdown report, add `--update-markdown work/COLLECTION_STATS.md` and pass `--limit` if you capped posts per query.
+| Selected associated feature | Accounts reporting it anywhere | Accounts reporting it in a presentation with all three core features |
+|---|---:|---:|
+| Fatigue | 9,031 | 77 |
+| Cognitive complaints | 8,346 | 72 |
+| Sleep disturbance | 6,620 | 92 |
+| PEM | 4,186 | 53 |
 
-## What can be reproduced
+The first column of counts covers the selected corpus. The last covers co-reporting within the **146** accounts with a coherent three-domain presentation. For example, fatigue and cognitive complaints occurred together in **4,615 accounts** across the selected corpus. [Feature counts](results/feature_counts.csv) · [Three-domain extensions](results/three_core_extensions.csv) · [Associated combinations](results/associated_combinations.csv)
 
-A clone is sufficient to repeat analyses of the published 17,140 threads, check the existing query groups, or import them into an analysis database. The original November 2026 SQLite checkpoint is local. It contains 102,510 retained posts, including posts outside the 11 published query groups, plus the downloaded comments, resume state, and the author-ID key. Starting a fresh run repeats the protocol against the archive available at run time, so results can change.
+**Synthetic counting example.** A post matching two phrases appears in two query indexes and enters review once. If its writer describes bodily alarm there and repeats that description in a reply, both messages can carry observations. The writer still counts once for A.
 
-On the collection machine, point `--output-dir` to `exports` and supply new phrases to reuse the original checkpoint. The collector writes new indexes and any newly selected thread files there, and fetches comments only when it has no completed copy. Use a separate report path if you pass `--stats-file`. [Working files and identifiers](exports/README.md)
+## Reading the evidence
 
-## License and dataset attribution
+Native model workers read disjoint assignments with local discussion context. Structural validation checked coverage, identifiers, codes and evidence spans. Source-visibility checks verified that assigned text appeared in worker outputs. A bounded review checked selected findings against their sources and recorded corrections. Clinical precision and recall were never measured. [Methods and limitations](docs/analysis-methods.md)
 
-The [Unlicense](LICENSE) covers the original project code and documentation. The dataset contains third-party posts and comments from Reddit, collected through Arctic Shift. The project grants no license to that third-party content.
+Accounts are proxies for writers. Selection by post wording, archive gaps, missing replies and self-report limit generalization. Silence leaves a feature unknown. Presentations vary, and the domains overlap conceptually. Difficulty expressing internal feelings may affect ascertainment in an unmeasured direction. These counts describe written overlap. They cannot establish prevalence, severity, a diagnosis, insular dysfunction or treatment efficacy.
+
+## Reading and reproducing the results
+
+- For the individual case, see the [clinical history and treatment course](case-report/clinical-history-and-treatment-course.pdf), [additional case material](case-report/additional-case-material.pdf) and [patient’s symptom pattern and analysis questions](case-report/symptom-pattern-and-analysis-questions.md).
+- For the Reddit findings, read the [clinician report](results/results.pdf) or open the [aggregate tables and data dictionary](docs/data-dictionary.md).
+- To reproduce the counts or explore another combination of coded features, download the [SQLite research database](data/research.sqlite3.gz). It covers the query-selected threads and their saved comments, with account groupings, symptom observations and links between reported episodes. The [database guide](data/README.md) explains the schema and how to query it.
+- Inspect [collection methods](PIPELINE.md), the [collection record](COLLECTION_STATS.md), the [selected export layout](exports/README.md) and the [analysis code and protocols](analysis/README.md).
+- From the repository root, run `(cd results && sha256sum -c SHA256SUMS)` to check the publication files. To rebuild the report from public totals, run `python3 -m pip install -r analysis/requirements-report.txt` in an activated Python 3.10+ environment, then run `python3 analysis/report.py --public`. The [reproduction guide](docs/reproducibility.md) covers setup, tests and recomputing the tables from the research database.
+- See [data availability and attribution](docs/data-availability.md) for the tracked source snapshot, the scope of the [code license](LICENSE) and version identifiers. The [roadmap](docs/ROADMAP.md) records the remaining work.

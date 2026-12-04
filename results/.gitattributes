@@ -1,0 +1,5 @@
+# The manifest covers exact artifact bytes across operating systems.
+*.csv -text
+*.pdf binary
+*.json text eol=lf
+SHA256SUMS text eol=lf

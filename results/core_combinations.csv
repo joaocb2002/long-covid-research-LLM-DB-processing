@@ -1,0 +1,8 @@
+support,core_features,account_ever,coherent_contains,coherent_exact_presentation,coherent_exact_at_highest
+inclusive,A,3677,3677,3210,2654
+inclusive,B,4256,4256,3709,3206
+inclusive,C,1927,1927,1510,1239
+inclusive,AB,1504,793,688,647
+inclusive,AC,859,358,236,212
+inclusive,BC,876,393,273,247
+inclusive,ABC,545,146,146,146

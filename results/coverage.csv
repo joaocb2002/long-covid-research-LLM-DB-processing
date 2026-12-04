@@ -1,0 +1,30 @@
+domain,measure,count
+collection,accounts,32401
+collection,comments,364009
+collection,flagged_threads,964
+collection,missing_comment_parents,1983
+collection,posts,17140
+collection,query_memberships,21010
+collection,zero_comment_threads,565
+collection_documented,archive_post_records_scanned,123510
+collection_documented,subreddit_posts_retained,102510
+message,findings,178705
+message,no_finding,202444
+message,unavailable,0
+message,failed,0
+message,pending,0
+batch,accepted,2681
+batch,planned_total,2681
+thread,terminal,17140
+query_membership,alarm,151
+query_membership,anxiety,9005
+query_membership,body pain,250
+query_membership,dysautonomia,2362
+query_membership,dyspnea,135
+query_membership,fight or flight,617
+query_membership,head pressure,1534
+query_membership,headaches,3837
+query_membership,hypervigilance,18
+query_membership,palpitations,2817
+query_membership,wired,284
+link,unresolved_inclusive,18

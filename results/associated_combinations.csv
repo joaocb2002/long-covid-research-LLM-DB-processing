@@ -1,0 +1,5 @@
+feature_1,feature_2,feature_3,coherent_accounts
+cognitive_anxiety,secondary_distress,,4331
+cognitive_complaint,fatigue,,4615
+cognitive_anxiety,cognitive_complaint,fatigue,1789
+cognitive_complaint,fatigue,sleep_disturbance,1758
