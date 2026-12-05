@@ -26,6 +26,6 @@ JOIN message AS m ON m.n = o.n
 WHERE o.feature = 'C' AND o.assertion IN ('clear', 'interpreted');
 ```
 
-For symptoms within the same presentation use the aggregation code’s episode-link logic. Grouping by account alone can combine features reported in different episodes. Studying an uncoded symptom requires returning to the thread text.
+The [account-history analysis](../docs/companion/README.md) intersects the sets of accounts supporting each feature. For symptoms within the same presentation use the aggregation code’s episode-link logic. Grouping by account alone can combine features reported in different episodes. Studying an uncoded symptom requires returning to the thread text.
 
 The [database builder](../analysis/build_research_db.py) copies the reviewed research fields into a new SQLite file. The original operational ledger, correction logs and collector checkpoint stay local. The [compressed-file checksum](SHA256SUMS) identifies this database version and the [full-table checksums](full-tables.sha256) identify the original computed output.

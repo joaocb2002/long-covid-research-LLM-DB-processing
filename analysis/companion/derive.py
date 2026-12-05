@@ -52,6 +52,29 @@ def derive(db, output):
         assert sum(n for region, n in regions.items() if set(mask) <= set(region)) == int(row["account_ever"])
     csv_file(output, "history_regions", ("exact_domains", "accounts"), sorted(regions.items()))
 
+    # Use the same feature vocabulary as the frozen same-presentation matrix.
+    # A set intersection counts an account once, regardless of message or episode.
+    original_matrix = read("coreporting_matrix")
+    codes = [k for k in original_matrix[0] if k != "feature"]
+    accounts_by_feature = {code: {a for a, features in ever.items() if code in features} for code in codes}
+    matrix_rows = []
+    for row in original_matrix:
+        a = row["feature"]
+        counts = [len(accounts_by_feature[a] & accounts_by_feature[b]) for b in codes]
+        assert all(n >= int(row[b]) for b, n in zip(codes, counts))
+        assert counts[codes.index(a)] == marginal[a]
+        matrix_rows.append([a, *counts])
+    csv_file(output, "history_pairs", ("feature", *codes), matrix_rows)
+
+    triple_accounts = set.intersection(*(accounts_by_feature[k] for k in "ABC"))
+    assert len(triple_accounts) == regions["ABC"]
+    added = [r["additional_feature"] for r in read("three_core_extensions")]
+    fatigue = triple_accounts & accounts_by_feature["fatigue"]
+    pem = triple_accounts & accounts_by_feature["pem"]
+    csv_file(output, "history_triple_features", ("additional_feature", "accounts"),
+             [(f, len(triple_accounts & accounts_by_feature[f])) for f in added]
+             + [("fatigue_and_pem", len(fatigue & pem)), ("fatigue_or_pem", len(fatigue | pem))])
+
     triples = {a: [g for g in groups if core <= g] for a, groups in coherent.items() if any(core <= g for g in groups)}
     assert len(triples) == int(combos["ABC"]["coherent_contains"])
     single = {r[0] for r in db.execute("""

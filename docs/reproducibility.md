@@ -1,16 +1,16 @@
 # Reproducing the results
 
-Run commands from the repository root in a POSIX shell. Opening the [CSV tables](../results/) or [clinician PDF](../results/results.pdf) requires no setup. Source collection and model calls are unnecessary for either reproduction level below.
+Run commands from the repository root in a POSIX shell. Opening the [CSV tables](../results/) or [Results manuscript](companion/Results.pdf) requires no setup. Source collection and model calls are unnecessary for either reproduction level below.
 
 ## 1. Check and display public aggregates
 
-Verify the reviewed files on Linux with `(cd results && sha256sum -c SHA256SUMS)`. On macOS use `shasum -a 256 -c SHA256SUMS` inside the same directory. To reproduce the README’s cumulative column using only the public table and Python’s standard library:
+Verify the reviewed files on Linux with `(cd results && sha256sum -c SHA256SUMS)`. On macOS use `shasum -a 256 -c SHA256SUMS` inside the same directory. To reproduce the companion’s cumulative account-history totals using only the public table and Python’s standard library:
 
 ```sh
 python3 - <<'PY'
 import csv
 with open("results/overlap.csv", newline="") as stream:
-    exact = {int(r["core_count"]): int(r["highest_coherent_accounts"])
+    exact = {int(r["core_count"]): int(r["account_ever_accounts"])
              for r in csv.DictReader(stream) if r["support"] == "inclusive"}
 for threshold in (1, 2, 3):
     print(threshold, sum(n for k, n in exact.items() if k >= threshold))
@@ -26,7 +26,7 @@ python3 -m venv .venv
 .venv/bin/python analysis/report.py --public
 ```
 
-The public command reads reviewed CSVs and snapshot metadata and writes `work/clinician-report.pdf`. The matching reader-facing report is `results/results.pdf`. The original production PDF is preserved locally in `analysis/results/`.
+The public command reads reviewed CSVs and snapshot metadata and writes `work/clinician-report.pdf`. The matching original episode-based report is `results/results.pdf`. The original production PDF is preserved locally in `analysis/results/`.
 
 The collector declares beautifulsoup4 4.15.0 and requests 2.33.0. Repository validation used Python 3.12.13, SQLite 3.53.3 and ReportLab 4.4.9 for the offline tests, research database replay and report comparison. The report dependency file records the tested renderer. The production record identifies the model and reasoning settings but provides no complete historical Python environment lock.
 
@@ -53,6 +53,8 @@ A single maintainer command refreshes the publication view from the authoritativ
 ```
 
 Semantic extraction is a separate operation requiring the source snapshot, prompts, model/tool access and source checks. Repeating it can produce different annotations. The research copy already incorporates the final corrections. Interim output under `analysis/results/partial/` is outside the publication workflow.
+
+For the additional account-history pair matrix, three-domain subgroup and manuscript figures, see the [companion source and replay guide](companion/README.md).
 
 ## Collection workflow
 

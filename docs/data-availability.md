@@ -14,6 +14,8 @@ The patient selected the [clinical history and treatment course](../case-report/
 
 ## Files selected for the results view
 
+The [current companion tables](companion/README.md) add account-history pair counts and additional symptoms among accounts reporting all three domains. Their inputs are the same corrected observations used for the original production tables.
+
 The original computation writes to local `analysis/results/`. The reviewed view in [results](../results/) includes coverage, reporting units, coherent and account-ever overlap, core combinations, the symptom co-reporting matrix and the clinician PDF rendered from the primary analysis. The matrix uses fixed feature codes. Some aggregate cells have small counts. They contain no account, message, quotation or narrative fields.
 
 The feature table retains inclusive, all-account, either-provenance rows. Associated pairs and triples are limited to those displayed in the report. Three-core extensions cover the associated symptoms discussed in the report and README. Treatment rows are restricted to the report’s named interventions, pooled across overlap groups. The complete treatment-name field can contain free text. The compact CSV selection omits the long tail. The research database retains treatment labels and coded responses for full aggregation. Response counts can overlap across courses.

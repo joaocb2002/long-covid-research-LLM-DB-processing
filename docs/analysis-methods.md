@@ -1,5 +1,7 @@
 # Methods and limitations
 
+The [current companion](companion/README.md) counts each feature supported anywhere in the writer’s selected posts and comments (account-ever inclusive). This emphasis was chosen after the team inspected the results. The production record below describes the original episode-based analysis and its separate account-history distribution.
+
 ## From proposal to completed analysis
 
 The December 2026 proposal asked how to recognize the patient’s experiences in everyday language and count recurring patterns across accounts. It proposed keeping replies with their context, recording the evidence for each finding and counting repeat reports from the same writer once per feature. It also suggested a small initial test of the instructions. The production run proceeded directly to the full selected corpus under the written extraction protocol. [Original analysis plan (PDF)](long-covid-reddit-analysis-plan.pdf) · [Production protocol](../analysis/protocol-v1.md)
@@ -22,7 +24,7 @@ The existing author ID is the practical proxy for an individual. The analysis co
 
 A treatment entry records personal use of a reported intervention. Named products, named procedures and identifiable approaches are summarized separately from class-only reports. Outcomes can overlap within an account or treatment across courses. From batch 15 onward the assignment prompt explicitly distinguishes incidental exposure from therapeutic use and regimen effects from individual effects. Missing outcomes remain unknown. Reported targets vary and can include comorbid symptoms. Co-intervention and outcome details are retained in the restricted evidence.
 
-Co-reporting cells and combination counts require support within a coherent same-account presentation. Counts describe which symptoms appeared together in written accounts. The table treats explicit denial and unknown as distinct and avoids using either to fill a positive co-reporting cell. The observed patterns do not establish clinical subtypes.
+In the original episode-based tables, co-reporting cells and combination counts require support within a coherent same-account presentation. Counts describe which symptoms appeared together in written accounts. The table treats explicit denial and unknown as distinct and avoids using either to fill a positive co-reporting cell. The observed patterns do not establish clinical subtypes.
 
 Aggregation encountered 18 links whose recorded presentation reference had no matching set of observations. Those links contributed no joins. The coverage table records this count separately from message review status.
 

@@ -14,7 +14,7 @@ function paintPair() {
   const aName = anchor.selectedOptions[0].textContent.toLowerCase();
   const bName = partner.selectedOptions[0].textContent.toLowerCase();
   document.querySelector("#pair-result").textContent =
-    `${number.format(both)} of ${number.format(total)} accounts reporting ${aName} (${percent.format(both / total)}) also described ${bName} in the same presentation.`;
+    `${number.format(both)} of ${number.format(total)} accounts reporting ${aName} (${percent.format(both / total)}) also described ${bName} somewhere in their selected posts or comments.`;
   for (const option of partner.options) option.disabled = option.value === a;
   for (const option of anchor.options) option.disabled = option.value === b;
 }

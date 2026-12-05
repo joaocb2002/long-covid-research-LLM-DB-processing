@@ -10,7 +10,7 @@ from string import Template
 SOURCE = Path(__file__).resolve().parent
 ROOT = SOURCE.parent
 sys.path.insert(0, str(ROOT / "analysis/companion"))
-from study import (ACCOUNTS, COMPANIONS, COVER, EVIDENCE, FEATURES, MATRIX, MATRIX_FEATURES, NESTED,
+from study import (ACCOUNTS, COMPANIONS, COVER, EVIDENCE, FEATURES, MATRIX, MATRIX_FEATURES, NESTED, LINKED_TRIPLES,
                    ORIGINS, PAIRS, POSTS, QUERIES, REGIONS, REPORTS, SOURCE_FEATURES, label, pct)
 
 SITE = ROOT / "work/pages/long-covid-research-LLM-DB-processing"
@@ -51,10 +51,12 @@ def build():
     counts = dict(terms="".join(queries), pairs="".join(pairs), origins="".join(origins), heat="".join(matrix_rows),
                   regions="".join(row((k, f"{REGIONS[k]:,}")) for k in ("A","B","C","AB","AC","BC","ABC")),
                   features=features, options=opts, matrix=json.dumps(MATRIX, separators=(",",":")),
-                  one=f"{NESTED[1]:,}", two=f"{NESTED[2]:,}", three=NESTED[3], history=REGIONS["ABC"],
-                  local=EVIDENCE["single_message_episode"], linked=EVIDENCE["requires_cross_message_linkage"],
-                  neither_linked=EVIDENCE["history_without_coherent_triple"], either=COMPANIONS["fatigue_or_pem"],
-                  either_pct=pct(COMPANIONS["fatigue_or_pem"],NESTED[3]), accounts=f"{ACCOUNTS:,}",
+                  one=f"{NESTED[1]:,}", two=f"{NESTED[2]:,}", three=NESTED[3],
+                  share_two=pct(NESTED[2], ACCOUNTS), share_three=pct(NESTED[3], ACCOUNTS),
+                  linked=LINKED_TRIPLES, single=EVIDENCE["single_message_episode"],
+                  either=COMPANIONS["fatigue_or_pem"], either_pct=pct(COMPANIONS["fatigue_or_pem"],NESTED[3]),
+                  accounts=f"{ACCOUNTS:,}", breathing=MATRIX["air_hunger"]["breathing_awareness"],
+                  pounding=MATRIX["pounding_heartbeat"]["normal_rate_during_symptoms"],
                   batches=f'{COVER["batch","accepted"]:,}')
     html = Template((SOURCE / "index.html.in").read_text()).substitute(counts)
     files = {f: SOURCE / f for f in ("site.css", "explore.js")}
@@ -65,7 +67,7 @@ def build():
     for filename in ("Methods.pdf", "Results.pdf"):
         # Keep the original aggregate report and the new Results manuscript distinct on case-insensitive hosts.
         files["manuscripts/"+filename] = REPORTS/filename
-    for cat, names in (("tables", ("query_yield", "triple_evidence", "triple_companions", "history_regions","feature_source")),
+    for cat, names in (("tables", ("query_yield", "triple_evidence", "triple_companions", "history_regions","feature_source","history_pairs","history_triple_features")),
                        ("figures", ("report-source", "domain-correlates", "domain-intersections"))):
         for name in names:
             for ext in (("csv",) if cat=="tables" else ("pdf","png")):

@@ -57,7 +57,8 @@ def sources():
 
 
 def heatmap():
-    c = canvas("domain-correlates", 180)
+    c = canvas("domain-correlates", 198)
+    text(c, 3, 184, "Both reported anywhere in the same account’s selected history", 11.5, bold=True)
     xs = (270, 345, 420)
     text(c, 3, 163, "Reported feature", bold=True)
     text(c, 222, 163, "Accounts", 10, "right", True)
@@ -79,7 +80,8 @@ def heatmap():
 
 
 def venn():
-    c = canvas("domain-intersections", 200)
+    c = canvas("domain-intersections", 220)
+    text(c, 3, 205, "Distinct accounts across their selected posting history", 11.5, bold=True)
     c.setStrokeGray(.22)
     c.setLineWidth(.95)
     for x, y in ((103, 133), (179, 133), (141, 72)):

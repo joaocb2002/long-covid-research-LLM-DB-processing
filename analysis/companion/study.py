@@ -24,7 +24,7 @@ def indexed(data, key, value):
 
 
 FEATURES = indexed(rows("feature_counts"), "feature", "distinct_accounts")
-MATRIX = {r["feature"]: {f: int(n) for f, n in r.items() if f != "feature"} for r in rows("coreporting_matrix")}
+MATRIX = {r["feature"]: {f: int(n) for f, n in r.items() if f != "feature"} for r in supplement("history_pairs")}
 COVER = {(r["domain"], r["measure"]): int(r["count"]) for r in rows("coverage")}
 UNITS = indexed(rows("reporting_units"), "measure", "count")
 ACCOUNTS = UNITS["processed_distinct_accounts"]
@@ -33,10 +33,12 @@ COMMENTS = COVER["collection", "comments"]
 QUERIES = supplement("query_yield")
 ORIGINS = {r["feature"]: r for r in supplement("feature_source")}
 REGIONS = indexed(supplement("history_regions"), "exact_domains", "accounts")
-COMPANIONS = indexed(supplement("triple_companions"), "feature_in_qualifying_presentation", "accounts")
+COMPANIONS = indexed(supplement("history_triple_features"), "additional_feature", "accounts")
 EVIDENCE = indexed(supplement("triple_evidence"), "evidence_scope", "accounts")
-EXACT = {int(r["core_count"]): int(r["highest_coherent_accounts"]) for r in rows("overlap")}
+EXACT = {int(r["core_count"]): int(r["account_ever_accounts"]) for r in rows("overlap")}
 NESTED = {k: sum(EXACT[j] for j in range(k, 4)) for k in (1, 2, 3)}
+
+LINKED_TRIPLES = EVIDENCE["single_message_episode"] + EVIDENCE["requires_cross_message_linkage"]
 
 LABELS = {
     "A": "Persistent bodily alarm", "B": "Diffuse bodily discomfort", "C": "Intrusive internal sensations",

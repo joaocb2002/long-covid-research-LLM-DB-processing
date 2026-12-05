@@ -2,7 +2,7 @@
 
 Stage 2 established the clinical question and counting plan. Stage 3 applied the [frozen protocol](protocol-v1.md) and [treatment clarification](protocol-v1.1-clarification.md) to the selected November 2026 archive. Stage 4 Part A presents those completed results. The production specification contains private clinical reference paths and stays local.
 
-The run finished December 4, 2026 UTC. See the [clinician report](../results/results.pdf), [coverage table](../results/coverage.csv), [methods](../docs/analysis-methods.md) and [reproduction commands](../docs/reproducibility.md). The following operational notes describe the historical worker workflow.
+The run finished December 4, 2026 UTC. See the [original aggregate report](../results/results.pdf), [coverage table](../results/coverage.csv), [methods](../docs/analysis-methods.md) and [reproduction commands](../docs/reproducibility.md). The [current companion](../docs/companion/README.md) presents the account-history analysis derived from this snapshot. The following operational notes describe the historical worker workflow.
 
 ## Historical checkpoint and resumption procedure
 

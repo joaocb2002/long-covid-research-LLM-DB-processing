@@ -78,3 +78,8 @@ footer{border-top:1px solid var(--rule)}footer .wrap{padding-block:1rem;font-siz
 }
 .figure-layout > *, .shelf > * { min-width:0 }
 .plate > a:first-child {display:block}
+.paper-head .dek {max-width:48rem;margin-inline:auto}
+.plate figcaption, .fold .plate {margin-top:.7rem}
+.fold .plate {max-width:44rem}
+.limitations, .data-links {margin-top:1.2rem}
+.limitations {max-width:50rem}
