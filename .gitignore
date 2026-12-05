@@ -19,3 +19,8 @@ __pycache__/
 /clinical/
 *.sqlite3
 *.sqlite3-*
+
+# Keep editable Word manuscripts local.
+*.doc
+*.docx
+*.docm

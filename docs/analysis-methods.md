@@ -1,5 +1,11 @@
 # Methods and limitations
 
+## From proposal to completed analysis
+
+The December 2026 proposal asked how to recognize the patient’s experiences in everyday language and count recurring patterns across accounts. It proposed keeping replies with their context, recording the evidence for each finding and counting repeat reports from the same writer once per feature. It also suggested a small initial test of the instructions. The production run proceeded directly to the full selected corpus under the written extraction protocol. [Original analysis plan (PDF)](long-covid-reddit-analysis-plan.pdf) · [Production protocol](../analysis/protocol-v1.md)
+
+The collector first saved a fixed set of threads. The language model then interpreted each assigned message, including who experienced a symptom and what a brief reply endorsed. Before a batch entered the ledger, software checked that the worker had seen the assigned text and that the cited passages matched the source. It saved the accepted findings, episode links and completion status together. This let the run resume after an interruption. Python subsequently counted accounts from the corrected ledger, so readers can rebuild the tables without repeating model review. [Collection workflow](../PIPELINE.md) · [Batch validation](../analysis/accept.py) · [Reproduction guide](reproducibility.md)
+
 ## Collection
 
 The source is the November 2026 export of r/covidlonghaulers collected through Arctic Shift. The documented scan covered 123,510 post records and retained 102,510 distinct subreddit posts. Matching 11 phrases in the title or body produced 21,010 memberships across 17,140 unique threads (16.7% of 102,510 retained posts). All matching posts were selected. All 364,009 saved comments in those threads are eligible, including brief replies and comments without a query term. Exported posts date from July 24, 2020 through November 25, 2026 UTC. The finished indexes establish selection and rank. The analysis uses each canonical thread once as primary material.

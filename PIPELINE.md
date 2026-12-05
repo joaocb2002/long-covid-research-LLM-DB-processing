@@ -2,6 +2,8 @@
 
 This protocol describes `collect_threads.py --archive --comprehensive`, the mode used for the published r/covidlonghaulers dataset. [Commands](docs/reproducibility.md#collection-workflow) · [Original run and counts](COLLECTION_STATS.md)
 
+The finished thread exports are the input to the [symptom extraction and counting methods](docs/analysis-methods.md).
+
 ## 1. Inputs and scan scope
 
 The inputs are a subreddit and a list of search phrases. The scan starts at a UTC cutoff set when the checkpoint is first created and works backward through Arctic Shift's `/api/posts/search` in pages of up to 100 records. By default it goes as far back as the archive returns data. An optional `--after YYYY-MM-DD` sets the lower date bound. The original run used the [11 published phrases](backfill_queries.txt) and had no lower date bound or post or comment cap.
