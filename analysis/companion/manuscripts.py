@@ -332,7 +332,7 @@ def results():
     heading(d, "4   Other symptoms in accounts reporting all three domains")
     para(
         d,
-        f"The index patient reported preserved exercise capacity and an absence of fatigue and post-exertional malaise (PEM). Among the {NESTED[3]} accounts reporting all three domains, {COMPANIONS['fatigue_or_pem']} ({pct(COMPANIONS['fatigue_or_pem'], NESTED[3])}) also described fatigue or PEM. Fatigue appeared in {COMPANIONS['fatigue']} histories, PEM in {COMPANIONS['pem']}, and both in {COMPANIONS['fatigue_and_pem']}. Sleep disturbance appeared in {COMPANIONS['sleep_disturbance']} and cognitive complaints in {COMPANIONS['cognitive_complaint']}.",
+        f"The index patient reported neither fatigue nor post-exertional malaise (PEM), suggesting a more specific central phenotype. Among the {NESTED[3]} accounts reporting all three domains, {COMPANIONS['fatigue_or_pem']} ({pct(COMPANIONS['fatigue_or_pem'], NESTED[3])}) also described fatigue or PEM. This contrast raises the possibility that fatigue and PEM involve mechanisms related to, but partly distinct from, those proposed for the insular phenotype. Fatigue appeared in {COMPANIONS['fatigue']} histories, PEM in {COMPANIONS['pem']}, and both in {COMPANIONS['fatigue_and_pem']}. Sleep disturbance appeared in {COMPANIONS['sleep_disturbance']} and cognitive complaints in {COMPANIONS['cognitive_complaint']}.",
     )
     sources(
         d,
