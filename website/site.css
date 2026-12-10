@@ -63,8 +63,7 @@ th:first-child,.scroller:has(.query-track) th:first-child{text-align:left} .scro
 button,select,input{font:inherit;color:var(--ink);border:1px solid #91a497;border-radius:3px;background:white;padding:.45rem .7rem;max-width:100%}
 select{appearance:none;width:100%;padding-right:2rem;background-image:linear-gradient(45deg,transparent 50%,#385344 50%),linear-gradient(135deg,#385344 50%,transparent 50%);background-size:5px 5px;background-position:calc(100% - 14px) 50%,calc(100% - 9px) 50%;background-repeat:no-repeat}
 button{cursor:pointer;font-size:.92rem}button:hover{background:#e1ebe4}#pair-result{margin-top:1rem;font-family:var(--serif);font-size:1.34rem;line-height:1.35}
-.data-links{gap:.65rem 1.2rem;flex-wrap:wrap}.long{max-height:23rem}.long thead th{position:sticky;top:0;background:#e8efe9}
-#matches{margin-left:1rem;font-size:.875rem}
+.data-links{gap:.65rem 1.2rem;flex-wrap:wrap}
 .footband{background:#edf1eb;border-top:1px solid var(--rule)}.shelf{display:grid;grid-template-columns:repeat(3,1fr);gap:2rem;margin-top:1.6rem}
 .shelf>div{border-top:1px solid #93a797;padding-top:.8rem}.shelf p{margin:.5rem 0}
 footer{border-top:1px solid var(--rule)}footer .wrap{padding-block:1rem;font-size:.9rem}
@@ -83,3 +82,41 @@ footer{border-top:1px solid var(--rule)}footer .wrap{padding-block:1rem;font-siz
 .fold .plate {max-width:44rem}
 .limitations, .data-links {margin-top:1.2rem}
 .limitations {max-width:50rem}
+
+/* The paper and its primary reading copy */
+:root {--ink:#172d39;--body:#384951;--green:#22536a;--pale:#f3f5f5;--rule:#cdd5d7;--paper:#fdfdfb}
+.paper-head {text-align:left;background:#f4f3ee;padding:clamp(2rem,4vw,4rem) 0}
+.paper-grid {display:grid;grid-template-columns:minmax(0,1.9fr) minmax(0,.82fr);align-items:center;gap:clamp(2rem,5vw,5rem)}
+h1 {max-width:unset;margin:0;font:normal clamp(2.15rem,3.55vw,3.35rem)/1.07 var(--serif);letter-spacing:-.034em;text-wrap:pretty}
+.byline {margin:.95rem 0 1.05rem;color:#59666a;font-size:.95rem}
+.byline span,.read-supp p span {margin:0 .24rem}
+.paper-head .dek {margin:0;font-size:1.04rem;line-height:1.58;max-width:43rem}
+.dek strong {color:var(--ink);font-weight:650}
+.cover {display:block;margin:auto;width:min(100%,17.5rem);background:white;box-shadow:0 10px 24px #26384122,0 0 0 1px #bfc6c3;transition:box-shadow .16s}
+.cover:hover {box-shadow:0 12px 25px #26384140,0 0 0 1px #768183}.cover img {width:100%;height:auto;display:block}
+.read-supp {margin-top:1.55rem}
+.primary {display:inline-flex;gap:1rem;align-items:center;justify-content:center;text-decoration:none;background:#203d4b;color:white;padding:.74rem 1.15rem;border-radius:3px;font-weight:600;line-height:1.4}
+.primary:hover {background:#132f3d}.primary span {font-size:1.25rem}
+.read-supp p {font-size:.85rem;color:#526067;margin-top:.43rem}
+.major {padding-block:clamp(2.3rem,4.2vw,3.9rem)}
+aside h3:not(:first-child) {margin-top:1.5rem}
+.atlas {display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:2rem;margin-top:1.8rem}
+.atlas figure {border-top:1px solid #aebbbe;padding:.9rem 0 0}
+.atlas img {display:block;object-fit:contain;mix-blend-mode:multiply;width:100%;height:clamp(9.5rem,15vw,12rem)}
+.atlas figcaption {margin-top:1rem}.atlas h3 {font-size:1.5rem;margin-bottom:.3rem}
+.atlas p,.method-strip p {color:var(--body);font-size:.98rem}
+.credits {margin-top:1.25rem;font-size:.82rem}.credits p {max-width:52rem}
+.method-strip {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:2rem;margin:1.45rem 0}
+.method-strip>div {display:flex;align-items:flex-start;gap:.8rem;border-top:1px solid var(--rule);padding-top:1rem}
+.method-strip img {object-fit:contain;flex:none}.method-strip p {margin-top:.35rem}
+@media (max-width:48rem) {
+ .paper-grid {grid-template-columns:minmax(0,1fr)}.cover {display:none}.paper-head{padding-block:2.2rem}
+ .atlas {gap:1rem}.atlas h3 {font-size:1.22rem}
+}
+@media (max-width:35rem) {
+ .atlas,.method-strip {grid-template-columns:1fr}.atlas figure {display:grid;grid-template-columns:30% 1fr;gap:1rem;align-items:center}
+ .atlas img {height:7rem}.atlas figcaption {margin:0}.method-strip {gap:1rem}
+ .mast nav {column-gap:1.15rem}
+}
+
+.nowrap {white-space:nowrap}

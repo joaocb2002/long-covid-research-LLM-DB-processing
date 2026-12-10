@@ -46,24 +46,24 @@ def build():
         origins.append(row([label(code)] + [f"{int(record[k]):,}" for k in ("opener_only", "both_sources", "reply_only", "accounts")]))
     matrix_rows = [row([label(code), f"{FEATURES[code]:,}"] + [f"{MATRIX[code][k]:,} ({pct(MATRIX[code][k], FEATURES[k])})" for k in "ABC"]) for code in MATRIX_FEATURES]
     opts = "".join(f'<option value="{f}">{escape(label(f))}</option>' for f in sorted(MATRIX, key=label))
-    features = "".join(f'<tr data-code="{escape(f)}"><th scope="row">{escape(label(f))}</th>'
-                       f'<td>{n:,}</td><td>{pct(n,ACCOUNTS)}</td></tr>' for f,n in sorted(FEATURES.items(),key=lambda item:-item[1]))
     counts = dict(terms="".join(queries), pairs="".join(pairs), origins="".join(origins), heat="".join(matrix_rows),
                   regions="".join(row((" + ".join(label(code) for code in k), f"{REGIONS[k]:,}")) for k in ("A","B","C","AB","AC","BC","ABC")),
-                  features=features, options=opts, matrix=json.dumps(MATRIX, separators=(",",":")),
+                  options=opts, matrix=json.dumps(MATRIX, separators=(",",":")),
                   one=f"{NESTED[1]:,}", two=f"{NESTED[2]:,}", three=NESTED[3],
-                  share_two=pct(NESTED[2], ACCOUNTS), share_three=pct(NESTED[3], ACCOUNTS),
+                  share_one=pct(NESTED[1], ACCOUNTS), share_two=pct(NESTED[2], ACCOUNTS), share_three=pct(NESTED[3], ACCOUNTS),
                   either=COMPANIONS["fatigue_or_pem"], either_pct=pct(COMPANIONS["fatigue_or_pem"],NESTED[3]),
                   accounts=f"{ACCOUNTS:,}", breathing=MATRIX["air_hunger"]["breathing_awareness"],
                   pounding=MATRIX["pounding_heartbeat"]["normal_rate_during_symptoms"],
                   batches=f'{COVER["batch","accepted"]:,}')
     html = Template((SOURCE / "index.html.in").read_text()).substitute(counts)
     files = {f: SOURCE / f for f in ("site.css", "explore.js")}
+    for image in ("supplement-cover.webp", "insula.webp", "cingulate.webp", "hippocampus.webp", "reddit.png", "openai.png"):
+        files[f"images/{image}"] = SOURCE / "images" / image
     files.update({f"fonts/{f}": SOURCE/"fonts"/f for f in ("DMSans.ttf", "DMSans-OFL.txt")})
     files.update({f"downloads/{f}": BASE / f for f in ("results.pdf","coreporting_matrix.csv","coverage.csv",
                   "feature_counts.csv","overlap.csv","core_combinations.csv","three_core_extensions.csv")})
     files["downloads/long-covid-reddit-analysis-plan.pdf"] = ROOT/"docs/long-covid-reddit-analysis-plan.pdf"
-    for filename in ("Methods.pdf", "Results.pdf"):
+    for filename in ("Supplementary-Materials.pdf", "Methods.pdf", "Results.pdf"):
         # Keep the original aggregate report and the new Results manuscript distinct on case-insensitive hosts.
         files["manuscripts/"+filename] = REPORTS/filename
     for cat, names in (("tables", ("query_yield", "triple_evidence", "triple_companions", "history_regions","feature_source","history_pairs","history_triple_features")),

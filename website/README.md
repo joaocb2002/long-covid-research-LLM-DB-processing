@@ -1,6 +1,6 @@
 # Research page maintenance
 
-The [research page](https://joaocb2002.github.io/long-covid-research-LLM-DB-processing/) connects the clinical question to corpus selection, case-informed symptom pairs, domain overlap and the contribution of replies. It includes both manuscript PDFs, downloadable publication figures and an interactive comparison of feature pairs.
+The [research page](https://joaocb2002.github.io/long-covid-research-LLM-DB-processing/) connects the clinical question to corpus selection, case-informed symptom pairs, domain overlap and the contribution of replies. The primary download is the five-page [supplementary materials PDF](../docs/companion/Supplementary-Materials.pdf). The site also includes downloadable figures, illustrated anatomical context from the paper and an interactive symptom-pair comparison. When the supplement changes, replace the PDF, update its checksum and refresh its first-page preview in `website/images/supplement-cover.webp`. The two earlier manuscript URLs remain available for existing links.
 
 ## Local preview
 

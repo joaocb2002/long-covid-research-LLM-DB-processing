@@ -1,6 +1,6 @@
 # Symptom overlap with a neurological Long COVID case
 
-[Results PDF](docs/companion/Results.pdf) · [Methods PDF](docs/companion/Methods.pdf) · [Study datasets v1.0](https://github.com/joaocb2002/long-covid-research-LLM-DB-processing/releases/tag/study-datasets-v1.0) · [Interactive research page](https://joaocb2002.github.io/long-covid-research-LLM-DB-processing/)
+[Supplementary materials (PDF)](docs/companion/Supplementary-Materials.pdf) · [Study datasets v1.0](https://github.com/joaocb2002/long-covid-research-LLM-DB-processing/releases/tag/study-datasets-v1.0) · [Interactive research page](https://joaocb2002.github.io/long-covid-research-LLM-DB-processing/)
 
 The case report describes persistent bodily alarm, diffuse body pain or discomfort, and increased interoceptive awareness. We examined how often people writing in r/covidlonghaulers described the same or related experiences. Eleven search phrases selected 17,140 of 102,510 eligible original posts (16.7%). Together with 364,009 saved replies, these yielded 381,149 messages for review.
 

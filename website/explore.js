@@ -14,7 +14,7 @@ function paintPair() {
   const aName = anchor.selectedOptions[0].textContent.toLowerCase();
   const bName = partner.selectedOptions[0].textContent.toLowerCase();
   document.querySelector("#pair-result").textContent =
-    `${number.format(both)} of ${number.format(total)} accounts reporting ${aName} (${percent.format(both / total)}) also described ${bName} somewhere in their selected posts or comments.`;
+    `${number.format(both)} of ${number.format(total)} accounts reporting ${aName} (${percent.format(both / total)}) also described ${bName} somewhere in their selected posts or replies.`;
   for (const option of partner.options) option.disabled = option.value === a;
   for (const option of anchor.options) option.disabled = option.value === b;
 }
@@ -28,19 +28,3 @@ document.querySelector("#swap").addEventListener("click", () => {
 });
 paintPair();
 document.querySelector("#pair-tool").hidden = false;
-
-const search = document.querySelector("#search");
-const featureRows = Array.from(document.querySelectorAll("#frequencies tbody tr"));
-function filterFeatures() {
-  const term = search.value.toLowerCase().trim();
-  let visible = 0;
-  for (const row of featureRows) {
-    const name = row.querySelector("th").textContent;
-    row.hidden = !(name + " " + row.dataset.code).toLowerCase().includes(term);
-    if (!row.hidden) visible++;
-  }
-  document.querySelector("#matches").textContent = visible ? `${visible} of ${featureRows.length} features` : "No matching features";
-}
-search.addEventListener("input", filterFeatures);
-filterFeatures();
-document.querySelector("#searchbox").hidden = false;
