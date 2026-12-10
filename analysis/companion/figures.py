@@ -1,11 +1,11 @@
-"""Draw the three manuscript figures as vector PDFs and 360 dpi PNGs."""
+"""Draw the two Results figures and the website source-comparison chart as vector PDFs and 360 dpi PNGs."""
 import argparse
 import subprocess
 from pathlib import Path
 from reportlab.pdfbase import pdfmetrics
 from reportlab.pdfbase.ttfonts import TTFont
 from reportlab.pdfgen.canvas import Canvas
-from study import FEATURES, MATRIX, MATRIX_FEATURES, ORIGINS, REGIONS, REPORTS, SOURCE_FEATURES, label, pct
+from study import ACCOUNTS, NESTED, FEATURES, MATRIX, MATRIX_FEATURES, ORIGINS, REGIONS, REPORTS, SOURCE_FEATURES, label, pct
 
 WIDTH = 468  # 6.5 inches at print size
 OUT = REPORTS / "figures"
@@ -57,52 +57,90 @@ def sources():
 
 
 def heatmap():
-    c = canvas("domain-correlates", 198)
-    text(c, 3, 184, "Both reported anywhere in the same account’s selected history", 11.5, bold=True)
-    xs = (270, 345, 420)
-    text(c, 3, 163, "Reported feature", bold=True)
-    text(c, 222, 163, "Accounts", 10, "right", True)
-    for x, label_text in zip(xs, ("A · Alarm", "B · Discomfort", "C · Awareness")):
-        text(c, x, 163, label_text, 10, "center", True)
-    line(c, 3, 156, 462, 156)
-    for i, code in enumerate(MATRIX_FEATURES):
-        y = 138-i*23
-        text(c, 3, y, label(code), 10.8)
-        text(c, 222, y, f"{FEATURES[code]:,}", 11, "right")
-        for x, domain in zip(xs, "ABC"):
-            n = MATRIX[code][domain]
-            share = n/FEATURES[code]
-            shade = .97-.79*share
+    c = canvas("domain-correlates", 207)
+    text(c, 3, 170, "Reported feature", bold=True)
+    text(c, 337, 194, "Symptom domain", 11, "center", True)
+    columns = (
+        (237, "A", ("Alarm",)),
+        (326, "B", ("Body pain or", "discomfort")),
+        (419, "C", ("Increased interoceptive", "awareness")),
+    )
+    for x, code, lines in columns:
+        for i, words in enumerate(reversed(lines)):
+            text(c, x, 170 + i * 10, words, 9.5, "center", True)
+        text(c, x, 155, f"n = {FEATURES[code]:,}", 10, "center")
+    line(c, 3, 149, 465, 149)
+    for i, feature in enumerate(MATRIX_FEATURES):
+        y = 131 - 24 * i
+        text(c, 3, y, label(feature), 10.1)
+        for x, code, _ in columns:
+            n, denom = MATRIX[feature][code], FEATURES[code]
+            shade = 0.97 - 0.60 * min(n / denom * 2, 1)
             c.setFillGray(shade)
-            c.rect(x-36, y-5.5, 72, 21, stroke=0, fill=1)
-            text(c, x, y, pct(n, FEATURES[code]), 11.2, "center", gray=1 if shade < .45 else 0)
+            c.rect(x - 43, y - 5.8, 86, 20.8, stroke=0, fill=1)
+            text(
+                c,
+                x,
+                y,
+                f"{n:,} ({pct(n, denom)})",
+                10.7,
+                "center",
+                gray=1 if shade < 0.48 else 0,
+            )
     c.save()
 
 
 def venn():
-    c = canvas("domain-intersections", 220)
-    text(c, 3, 205, "Distinct accounts across their selected posting history", 11.5, bold=True)
-    c.setStrokeGray(.22)
-    c.setLineWidth(.95)
-    for x, y in ((103, 133), (179, 133), (141, 72)):
-        c.circle(x, y, 61)
-    coords = {"A": (78, 140), "B": (201, 140), "C": (141, 46), "AB": (141, 153),
-              "AC": (105, 97), "BC": (177, 97), "ABC": (141, 111)}
-    for mask, (x, y) in coords.items():
-        text(c, x, y, f"{REGIONS[mask]:,}", 11.6, "center", True)
-    text(c, 39, 177, "A", 16, bold=True)
-    text(c, 231, 177, "B", 16, bold=True)
-    text(c, 202, 25, "C", 16, bold=True)
-    for i, (domain, name) in enumerate(zip("ABC", ("Persistent bodily alarm", "Diffuse bodily discomfort", "Intrusive internal sensations"))):
-        y = 157-i*57
-        text(c, 264, y, domain+"   "+name, 12, bold=True)
-        text(c, 284, y-18, f"{FEATURES[domain]:,} accounts", 11)
+    c = canvas("domain-intersections", 295)
+    text(
+        c,
+        234,
+        281,
+        "Symptom domains in selected r/covidlonghaulers posts and replies",
+        12,
+        "center",
+        True,
+    )
+    for x, name, n in (
+        (78, "All identifiable accounts", ACCOUNTS),
+        (235, "At least one domain", NESTED[1]),
+        (390, "No domain documented", ACCOUNTS - NESTED[1]),
+    ):
+        text(c, x, 260, name, 10.5, "center")
+        value = f"{n:,}" if n == ACCOUNTS else f"{n:,} ({pct(n, ACCOUNTS)})"
+        text(c, x, 245, value, 12, "center", True)
+    line(c, 20, 236, 448, 236)
+    c.setLineWidth(0.9)
+    c.setStrokeGray(0.22)
+    for x, y in ((196, 140), (272, 140), (234, 80)):
+        c.circle(x, y, 60)
+    for code, (x, y) in {
+        "A": (169, 146),
+        "B": (299, 146),
+        "C": (234, 52),
+        "AB": (234, 163),
+        "AC": (199, 103),
+        "BC": (269, 103),
+        "ABC": (234, 121),
+    }.items():
+        text(c, x, y, f"{REGIONS[code]:,}", 12, "center", True)
+    for x, y, code, side in (
+        (134, 219, "A", "center"),
+        (335, 219, "B", "center"),
+        (234, 7, "C", "center"),
+    ):
+        string = f"{label(code)} ({FEATURES[code]:,})"
+        text(c, x, y, string, 11.5, side, True)
+    line(c, 143, 212, 156, 185)
+    line(c, 324, 212, 314, 183)
     c.save()
 
 
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("font_directory", type=Path, help="Contains Times.TTF and Timesbd.TTF")
+    parser.add_argument(
+        "font_directory", type=Path, help="Contains Times.TTF and Timesbd.TTF"
+    )
     args = parser.parse_args()
     for face, filename in (("TNR", "Times.TTF"), ("TNR-Bold", "Timesbd.TTF")):
         pdfmetrics.registerFont(TTFont(face, str(args.font_directory / filename)))

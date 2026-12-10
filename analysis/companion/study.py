@@ -41,16 +41,16 @@ NESTED = {k: sum(EXACT[j] for j in range(k, 4)) for k in (1, 2, 3)}
 LINKED_TRIPLES = EVIDENCE["single_message_episode"] + EVIDENCE["requires_cross_message_linkage"]
 
 LABELS = {
-    "A": "Persistent bodily alarm", "B": "Diffuse bodily discomfort", "C": "Intrusive internal sensations",
-    "pounding_heartbeat": "Pounding heartbeat", "normal_rate_during_symptoms": "Normal or non-elevated rate",
+    "A": "Alarm", "B": "Body pain or discomfort", "C": "Increased interoceptive awareness",
+    "pounding_heartbeat": "Pounding heartbeat", "normal_rate_during_symptoms": "Normal or non-elevated heart rate",
     "air_hunger": "Air hunger", "breathing_awareness": "Heightened breathing awareness",
-    "alarm_without_worry": "Bodily alarm without conscious worry", "head_burning": "Burning in the head",
+    "alarm_without_worry": "Alarm without accompanying worry", "head_burning": "Burning in the head",
     "touch_discomfort": "Discomfort with touch", "exaggerated_startle": "Exaggerated startle",
     "pem": "Post-exertional malaise", "head_pressure": "Head pressure", "sound_intolerance": "Sound intolerance",
 }
 SOURCE_FEATURES = ("pounding_heartbeat", "breathing_awareness", "head_burning", "exaggerated_startle", "touch_discomfort")
 MATRIX_FEATURES = ("alarm_without_worry", "touch_discomfort", "breathing_awareness", "pounding_heartbeat", "air_hunger", "exaggerated_startle")
-PAIRS = (("pounding_heartbeat", "normal_rate_during_symptoms"), ("air_hunger", "breathing_awareness"),
+PAIRS = (("pounding_heartbeat", "normal_rate_during_symptoms"), ("breathing_awareness", "air_hunger"),
          ("head_pressure", "head_burning"), ("exaggerated_startle", "sound_intolerance"),
          ("B", "touch_discomfort"), ("A", "alarm_without_worry"))
 

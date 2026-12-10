@@ -1,5 +1,7 @@
 # Research database for the selected Reddit threads
 
+[Study datasets v1.0](https://github.com/joaocb2002/long-covid-research-LLM-DB-processing/releases/tag/study-datasets-v1.0) provides two SQLite downloads. The screening file contains the titles and bodies of 102,510 eligible posts. The selected-thread file contains 17,140 original posts, 364,009 saved replies and the corrected classifications. The release includes the schema, example queries and file checksums.
+
 [Download the compressed SQLite database](research.sqlite3.gz) or use the copy in your clone (32.6 MB compressed, 112.1 MB unpacked). The broader collector checkpoint holds 102,510 distinct retained posts. This research copy of the extraction ledger covers the 17,140 posts that matched the search and all 364,009 saved comments attached to them. It includes derived observations and links across episodes. A reader can inspect the original wording in the already-tracked thread exports.
 
 ## What's in the database?

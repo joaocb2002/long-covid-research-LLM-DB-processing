@@ -1,5 +1,7 @@
 # r/covidlonghaulers dataset
 
+[Study datasets v1.0](https://github.com/joaocb2002/long-covid-research-LLM-DB-processing/releases/tag/study-datasets-v1.0) provides two SQLite downloads. The screening file contains the titles and bodies of 102,510 eligible posts. The selected-thread file contains 17,140 original posts, 364,009 saved replies and the corrected classifications. The release includes the schema, example queries and file checksums.
+
 The completed export contains **17,140 unique posts**, **364,009 comments**, and **32,401 distinct author IDs** across those posts and comments. The exported posts date from **July 24, 2020 to November 25, 2026** (UTC). Collection finished on November 27, 2026.
 
 ## File layout

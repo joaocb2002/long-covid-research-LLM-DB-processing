@@ -1,8 +1,10 @@
 # Symptom overlap with a neurological Long COVID case
 
-**[Open the research page](https://joaocb2002.github.io/long-covid-research-LLM-DB-processing/)** for the clinical question, findings, figures and interactive symptom-pair comparisons. The [Results PDF](docs/companion/Results.pdf) and [Methods PDF](docs/companion/Methods.pdf) are the reading copies for clinical review.
+[Results PDF](docs/companion/Results.pdf) · [Methods PDF](docs/companion/Methods.pdf) · [Study datasets v1.0](https://github.com/joaocb2002/long-covid-research-LLM-DB-processing/releases/tag/study-datasets-v1.0) · [Interactive research page](https://joaocb2002.github.io/long-covid-research-LLM-DB-processing/)
 
-Across 381,149 posts and comments from r/covidlonghaulers, 2,149 of 32,401 identifiable accounts (6.6%) reported at least two of the case’s three symptom domains somewhere in their selected posting history. Of the 545 accounts reporting all three, 146 described them within one connected presentation. These are counts of accounts in a query-selected community. The overlap helps identify clinical questions for follow-up. Testing the proposed insular mechanism would require independent clinical data.
+The case report describes persistent bodily alarm, diffuse body pain or discomfort, and increased interoceptive awareness. We examined how often people writing in r/covidlonghaulers described the same or related experiences. Eleven search phrases selected 17,140 of 102,510 eligible original posts (16.7%). Together with 364,009 saved replies, these yielded 381,149 messages for review.
+
+Among 32,401 identifiable accounts, 7,166 (22.1%) reported at least one of the three domains, 2,149 (6.6%) reported at least two, and 545 (1.7%) reported all three. More specific experiences also overlapped: of 506 accounts describing heightened breathing awareness, 413 (81.6%) also described air hunger. These proportions describe symptom reporting in the selected discussions.
 
 ## Working with the repository
 

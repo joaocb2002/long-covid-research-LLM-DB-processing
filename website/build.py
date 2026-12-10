@@ -10,7 +10,7 @@ from string import Template
 SOURCE = Path(__file__).resolve().parent
 ROOT = SOURCE.parent
 sys.path.insert(0, str(ROOT / "analysis/companion"))
-from study import (ACCOUNTS, COMPANIONS, COVER, EVIDENCE, FEATURES, MATRIX, MATRIX_FEATURES, NESTED, LINKED_TRIPLES,
+from study import (ACCOUNTS, COMPANIONS, COVER, FEATURES, MATRIX, MATRIX_FEATURES, NESTED,
                    ORIGINS, PAIRS, POSTS, QUERIES, REGIONS, REPORTS, SOURCE_FEATURES, label, pct)
 
 SITE = ROOT / "work/pages/long-covid-research-LLM-DB-processing"
@@ -37,23 +37,22 @@ def build():
     for r in QUERIES:
         n, exclusive = int(r["posts"]), int(r["exclusive_posts"])
         queries.append(f'<tr><th scope="row">{escape(r["phrase"])}</th><td><span class="query-track" aria-hidden="true">'
-                       f'<i style="width:{100*n/int(QUERIES[0]["posts"]):.5f}%"></i></span>{n:,}</td>'
+                       f'<i style="width:{100*n/POSTS:.5f}%"></i></span>{n:,}</td>'
                        f'<td>{pct(n, POSTS)}</td><td>{exclusive:,}</td></tr>')
     pairs = [row((label(a), label(b), f"{MATRIX[a][b]:,}", f"{MATRIX[a][b]:,} / {FEATURES[a]:,} ({pct(MATRIX[a][b],FEATURES[a])})")) for a,b in PAIRS]
     origins = []
     for code in SOURCE_FEATURES:
         record = ORIGINS[code]
         origins.append(row([label(code)] + [f"{int(record[k]):,}" for k in ("opener_only", "both_sources", "reply_only", "accounts")]))
-    matrix_rows = [row([label(code), f"{FEATURES[code]:,}"] + [f"{MATRIX[code][k]:,} ({pct(MATRIX[code][k], FEATURES[code])})" for k in "ABC"]) for code in MATRIX_FEATURES]
+    matrix_rows = [row([label(code), f"{FEATURES[code]:,}"] + [f"{MATRIX[code][k]:,} ({pct(MATRIX[code][k], FEATURES[k])})" for k in "ABC"]) for code in MATRIX_FEATURES]
     opts = "".join(f'<option value="{f}">{escape(label(f))}</option>' for f in sorted(MATRIX, key=label))
     features = "".join(f'<tr data-code="{escape(f)}"><th scope="row">{escape(label(f))}</th>'
                        f'<td>{n:,}</td><td>{pct(n,ACCOUNTS)}</td></tr>' for f,n in sorted(FEATURES.items(),key=lambda item:-item[1]))
     counts = dict(terms="".join(queries), pairs="".join(pairs), origins="".join(origins), heat="".join(matrix_rows),
-                  regions="".join(row((k, f"{REGIONS[k]:,}")) for k in ("A","B","C","AB","AC","BC","ABC")),
+                  regions="".join(row((" + ".join(label(code) for code in k), f"{REGIONS[k]:,}")) for k in ("A","B","C","AB","AC","BC","ABC")),
                   features=features, options=opts, matrix=json.dumps(MATRIX, separators=(",",":")),
                   one=f"{NESTED[1]:,}", two=f"{NESTED[2]:,}", three=NESTED[3],
                   share_two=pct(NESTED[2], ACCOUNTS), share_three=pct(NESTED[3], ACCOUNTS),
-                  linked=LINKED_TRIPLES, single=EVIDENCE["single_message_episode"],
                   either=COMPANIONS["fatigue_or_pem"], either_pct=pct(COMPANIONS["fatigue_or_pem"],NESTED[3]),
                   accounts=f"{ACCOUNTS:,}", breathing=MATRIX["air_hunger"]["breathing_awareness"],
                   pounding=MATRIX["pounding_heartbeat"]["normal_rate_during_symptoms"],
