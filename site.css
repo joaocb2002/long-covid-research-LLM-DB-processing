@@ -96,7 +96,6 @@ h1 {max-width:unset;margin:0;font:normal clamp(2.15rem,3.55vw,3.35rem)/1.07 var(
 .affiliations {margin:0 0 clamp(1.75rem,3vw,2.25rem);padding-inline-start:1.5em;color:#526067;font-size:.8rem;line-height:1.45}
 .affiliations strong {font-weight:600}
 .affiliations li {padding-inline-start:.15em}
-.affiliations li:target {color:var(--ink);font-weight:600}
 .read-supp p span {margin:0 .24rem}
 .paper-head .dek {margin:0;font-size:1.04rem;line-height:1.58;max-width:43rem}
 .dek strong {color:var(--ink);font-weight:650}
