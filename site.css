@@ -88,8 +88,15 @@ footer{border-top:1px solid var(--rule)}footer .wrap{padding-block:1rem;font-siz
 .paper-head {text-align:left;background:#f4f3ee;padding:clamp(2rem,4vw,4rem) 0}
 .paper-grid {display:grid;grid-template-columns:minmax(0,1.9fr) minmax(0,.82fr);align-items:center;gap:clamp(2rem,5vw,5rem)}
 h1 {max-width:unset;margin:0;font:normal clamp(2.15rem,3.55vw,3.35rem)/1.07 var(--serif);letter-spacing:-.034em;text-wrap:pretty}
-.byline {margin:.95rem 0 1.05rem;color:#59666a;font-size:.95rem}
-.byline span,.read-supp p span {margin:0 .24rem}
+.byline {margin:.95rem 0 .45rem;color:#59666a;font-size:.95rem}
+.byline span {white-space:nowrap}
+.byline sup {font-size:.72em;line-height:0}
+.byline sup a {text-decoration:none}
+.byline sup a:hover {text-decoration:underline}
+.affiliations {margin:0 0 1.1rem;padding-inline-start:1.5em;color:#526067;font-size:.86rem;line-height:1.5}
+.affiliations li {padding-inline-start:.15em}
+.affiliations li:target {color:var(--ink);font-weight:600}
+.read-supp p span {margin:0 .24rem}
 .paper-head .dek {margin:0;font-size:1.04rem;line-height:1.58;max-width:43rem}
 .dek strong {color:var(--ink);font-weight:650}
 .cover {display:block;margin:auto;width:min(100%,17.5rem);background:white;box-shadow:0 10px 24px #26384122,0 0 0 1px #bfc6c3;transition:box-shadow .16s}
