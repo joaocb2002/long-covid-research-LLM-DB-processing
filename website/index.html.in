@@ -9,7 +9,19 @@
 <main id="main">
 <section class="paper-head"><div class="wrap paper-grid"><div class="paper-intro">
 <h1>Hyperarousal-type neurological <span class="nowrap">post-COVID</span> with widespread pain: a case report and Large Language Model analysis of public patient reports</h1>
-<p class="byline" aria-label="Authors">Miguel Castelo-Branco <span aria-hidden="true">·</span> João Castelo-Branco <span aria-hidden="true">·</span> Diogo Carneiro <span aria-hidden="true">·</span> Paula Pereira <span aria-hidden="true">·</span> Sónia Batista</p>
+<p class="byline" aria-label="Authors">
+<span>Miguel Castelo-Branco<sup><a href="#affiliation-1" aria-label="Affiliation 1">1</a></sup></span>,
+<span>João Castelo-Branco<sup><a href="#affiliation-2" aria-label="Affiliation 2">2</a></sup></span>,
+<span>Diogo Carneiro<sup><a href="#affiliation-1" aria-label="Affiliation 1">1</a>,<a href="#affiliation-3" aria-label="Affiliation 3">3</a></sup></span>,
+<span>Paula Pereira<sup><a href="#affiliation-4" aria-label="Affiliation 4">4</a></sup></span> and
+<span>Sónia Batista<sup><a href="#affiliation-3" aria-label="Affiliation 3">3</a></sup></span>
+</p>
+<ol class="affiliations" aria-label="Author affiliations">
+<li id="affiliation-1">Coimbra Institute for Biomedical Imaging and Translational Research, University of Coimbra, Portugal</li>
+<li id="affiliation-2">Instituto Superior Técnico, University of Lisbon, Portugal</li>
+<li id="affiliation-3">Department of Neurology, ULS-Coimbra, Coimbra, Portugal</li>
+<li id="affiliation-4">Department of Anesthesiology, ULS-Coimbra, Coimbra, Portugal</li>
+</ol>
 <p class="dek">The index patient described persistent bodily alarm, widespread pain and unusually intense awareness of internal sensations after COVID-19. In the data-driven component of the case report, we examined public Long COVID discussions. <strong>$three of $accounts identifiable accounts</strong> described all three symptom domains.</p>
 <div class="read-supp"><a class="primary" href="manuscripts/Supplementary-Materials.pdf">Read the supplementary materials <span aria-hidden="true">→</span></a>
 <p>Methods and results <span>·</span> PDF <span>·</span> 5 pages</p></div></div>
